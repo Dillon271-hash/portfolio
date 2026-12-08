@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://dillondaiagi.vercel.app/media/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23111'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23333' stroke-width='1.5'/%3E%3Ccircle cx='32' cy='32' r='11' fill='%23ff3d22'/%3E%3Ccircle cx='32' cy='32' r='3' fill='%23111'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0a'/%3E%3Ctext x='32' y='43' font-family='Arial Narrow,Arial,sans-serif' font-weight='700' font-size='30' fill='%23fff' text-anchor='middle'%3EDD%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500;600&family=Oswald:wght@500;600&family=Darumadrop+One&family=Fredoka:wght@500&family=Patrick+Hand&display=swap" rel="stylesheet">
@@ -36,7 +36,7 @@ img,video{display:block;max-width:100%}
 /* header */
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:26px;padding-bottom:26px}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none}
-.logo svg{width:52px;height:52px;flex:none}
+.mono{width:52px;height:52px;flex:none;display:grid;place-items:center;background:var(--ink);color:var(--bg);border-radius:8px;font:600 23px/1 Oswald,"Arial Narrow",sans-serif;letter-spacing:.02em}
 .logo b{display:block;font:600 27px/0.92 Oswald,"Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.005em}
 .logo small{display:block;font:500 9.5px/1 "Inter Tight",sans-serif;letter-spacing:.16em;text-transform:uppercase;margin-top:6px}
 nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
@@ -120,6 +120,44 @@ figcaption{font-size:14px;color:var(--mut);margin-top:10px}
 .take{margin-top:clamp(48px,7vw,96px);padding:clamp(26px,4vw,52px);background:var(--soft)}
 .take h2{font-size:16px;font-weight:600;margin:0 0 12px}
 .take>p:first-of-type{font-weight:300;font-size:clamp(22px,2.3vw,31px);line-height:1.3;margin:0;max-width:34em;text-wrap:balance}
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,4vw,60px)}
+.why>h2{margin:0}.why p{font-size:18px;margin:0 0 14px;max-width:40em}
+.lab{font:500 15px/1.2 "Inter Tight",sans-serif;color:var(--mut);margin:0 0 12px}
+.brand-2 .lab,.brand-row+.brand-2{margin-top:0}
+.brand-row{margin-bottom:28px}
+.exp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2.4vw,32px);padding:clamp(22px,3.4vw,48px)}
+.exp img{width:100%;height:auto;border-radius:18px;box-shadow:0 0 0 1px #24222a,0 18px 40px -18px #000}
+.exp h3{font:400 clamp(22px,2vw,28px)/1.1 Fredoka,"Inter Tight",sans-serif;margin:20px 0 8px;color:#ffb13b}
+.exp p{margin:0;font-size:15px;color:#cfc9bd}
+.tryit{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(16px,3vw,40px);align-items:center;padding:clamp(20px,3vw,36px) clamp(22px,3.4vw,48px)}
+.tryit img{width:clamp(72px,8vw,110px);height:auto;border-radius:18px}
+.tryit h2{font:400 clamp(24px,2.4vw,34px)/1.1 Fredoka,sans-serif;margin:0 0 6px;color:#efeadf}
+.tryit p{margin:0;color:#cfc9bd;max-width:38em}
+.btn.light{background:#ffb13b;color:#1a1000}
+.concepts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.concepts>div{border-top:1px solid var(--ink);padding-top:16px}
+.concepts img{width:64px;height:64px;border-radius:14px}
+.concepts h3{font-size:18px;font-weight:600;margin:14px 0 6px;line-height:1.25}
+.concepts p{margin:0;font-size:15px;color:var(--mut)}
+.mocks{overflow:hidden;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);padding:clamp(22px,3.4vw,48px);justify-items:center}
+.mock{container-type:inline-size;width:100%;max-width:300px;aspect-ratio:9/16;border-radius:18px;padding:24px 22px 22px;display:flex;flex-direction:column;position:relative;overflow:hidden;font-family:Fredoka,sans-serif;box-shadow:0 20px 50px -20px #000}
+.mk{font:400 5cqw/1 "Darumadrop One",sans-serif;letter-spacing:.04em;opacity:.85}
+.mh{font:400 13cqw/.95 "Darumadrop One",sans-serif;margin:6cqw 0 6cqw}
+.ms{display:flex;align-items:baseline;gap:3cqw;border-top:1px solid currentColor;padding:2.6cqw 0;opacity:.95}
+.ms b{font:400 10cqw/1 "Patrick Hand",cursive;min-width:16cqw}.ms span{font-size:5cqw}
+.mc{position:absolute;width:30cqw;height:30cqw;border-radius:6cqw;right:7cqw;bottom:17cqw;transform:rotate(8deg)}
+.mcta{margin-top:auto;align-self:flex-start;font-size:4.6cqw;font-weight:500;padding:2.6cqw 4.6cqw;border-radius:99px;background:#08070a;color:#ffb13b}
+.m1{background:radial-gradient(120% 70% at 20% 0%,#ffb13b 0,#ff3d22 45%,#ff1f7a 100%);color:#1a0800}
+.m2{background:#6a2ce0;color:#efeadf}.m2 .mcta{background:#ffd400;color:#1a1400}
+.msub{font-size:6cqw;margin:-3cqw 0 5cqw;color:#ffd400}
+.poll{display:flex;justify-content:space-between;align-items:center;background:#efeadf;color:#08070a;border-radius:4cqw;padding:3cqw 4.6cqw;margin-bottom:2.6cqw;font-size:5.4cqw;font-weight:500}
+.poll b{font:400 7cqw/1 "Patrick Hand",cursive;color:#ff3d22}
+.m3{background:#08070a;color:#efeadf;box-shadow:inset 0 0 0 1px #2a2930,0 20px 50px -20px #000}.m3 .mh{color:#ffb13b}.m3 .mcta{background:#ff1f7a;color:#fff}
+.top{list-style:none;margin:0;padding:0;counter-reset:t}
+.top li{counter-increment:t;display:flex;align-items:center;gap:3cqw;padding:2.2cqw 0;border-bottom:1px solid #2a2930;font-size:5.2cqw}
+.top li::before{content:counter(t);font:400 7cqw/1 "Patrick Hand",cursive;color:#ff1f7a;width:6cqw}
+.top li span{flex:1}.top b{font:400 6.6cqw/1 "Patrick Hand",cursive;color:#ffd400}
+.m3 .mc{bottom:15cqw}
 /* disko */
 .cover{margin:clamp(36px,5vw,64px) 0 0}.cover img{width:100%;height:auto}
 .void{background:#08070a;color:#efeadf}
@@ -183,6 +221,9 @@ footer p{margin:0;max-width:46em}
   .swatches{grid-template-columns:repeat(4,minmax(0,1fr))}
   .skills{grid-template-columns:repeat(2,minmax(0,1fr))}
   .me-top{grid-template-columns:minmax(0,1fr)}
+  .exp{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .concepts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .why{grid-template-columns:minmax(0,1fr)}
   .hero2{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:700px){
@@ -190,6 +231,9 @@ footer p{margin:0;max-width:46em}
   .plates{gap:22px}
   .cols{grid-template-columns:minmax(0,1fr)}
   .split{grid-template-columns:minmax(0,1fr)}
+  .tryit{grid-template-columns:minmax(0,1fr);justify-items:start}
+  .mocks{grid-template-columns:minmax(0,1fr)}
+  .concepts{grid-template-columns:minmax(0,1fr)}
   .big{grid-template-columns:minmax(0,1fr)}
   .strip figure{flex-basis:78%}
   .tile.wide .ph{aspect-ratio:4/3}
@@ -198,7 +242,7 @@ footer p{margin:0;max-width:46em}
   .brand-row .fill{aspect-ratio:2.4}
   .xp li{grid-template-columns:minmax(0,1fr);gap:8px}
   nav{gap:18px}nav .ico{margin-left:4px}
-  .logo svg{width:44px;height:44px}.logo b{font-size:23px}
+  .mono{width:44px;height:44px;font-size:20px}.logo b{font-size:23px}
 }
 @media (prefers-reduced-motion:reduce){.tile img{transition:none}.tile:hover img{transform:none}}
 </style>
@@ -207,14 +251,7 @@ footer p{margin:0;max-width:46em}
 <header>
   <div class="wrap">
     <a class="logo" href="#work" aria-label="Dillon Daiagi, home">
-      <svg viewBox="0 0 64 64" aria-hidden="true">
-        <defs><radialGradient id="lbl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff3d22"/><stop offset=".55" stop-color="#ff5a22"/><stop offset="1" stop-color="#ffb13b"/></radialGradient></defs>
-        <circle cx="32" cy="32" r="30" fill="#111"/>
-        <g fill="none" stroke="#2a2a2e" stroke-width=".8"><circle cx="32" cy="32" r="26"/><circle cx="32" cy="32" r="22.5"/><circle cx="32" cy="32" r="19"/><circle cx="32" cy="32" r="15.5"/></g>
-        <path d="M14 14 A26 26 0 0 1 40 7" stroke="#55555c" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7"/>
-        <circle cx="32" cy="32" r="10.5" fill="url(#lbl)"/>
-        <circle cx="32" cy="32" r="2.6" fill="#0a0a0a"/>
-      </svg>
+      <span class="mono" aria-hidden="true">DD</span>
       <span><b>Dillon<br>Daiagi</b><small>Marketing · Live entertainment</small></span>
     </a>
     <nav aria-label="Main">
@@ -247,40 +284,62 @@ footer p{margin:0;max-width:46em}
 <!-- DISKO -->
 <article data-view="disko" class="wrap case" hidden>
   <h1>Disko</h1>
-  <p class="tag">Rank every DJ set you’ve ever heard.</p>
+  <p class="tag" style="margin-bottom:12px">Rank every DJ set you’ve ever heard.</p>
+  <p class="lede" style="max-width:40em;margin:0 0 26px">A social platform designed for electronic music fans to document live performances, discover new artists, and connect through shared experiences on the dance floor.</p>
   <ul class="credits">
-    <li><b>Role</b> – Founder: concept, product direction, brand identity &amp; marketing</li>
-    <li><b>Disko</b> – Independent music-tech project, prototype in development</li>
-    <li><b>In short</b> – Think Beli, but for DJ sets</li>
+    <li><b>Role</b> – Founder | Product Strategy, Creative Direction, Brand Development &amp; Marketing</li>
+    <li><b>Project</b> – Independent music-tech venture, currently in prototype development</li>
   </ul>
   <div class="btns"><a class="btn" href="https://dj-app-coral.vercel.app/" target="_blank" rel="noopener">Explore the prototype ↗</a></div>
   <figure class="cover"><img src="media/disko-cover.jpg" alt="Five Disko app screens fanned across an amber, orange and pink gradient" width="2400" height="1100"></figure>
-  <div class="cis">
-    <div><h2>The Challenge</h2><p>Electronic music fans see countless sets, but there’s no single place to document those nights, compare favourite performances or discover new artists through friends.</p></div>
-    <div><h2>The Insight</h2><p>Fans don’t just love a DJ – they love a specific set, at a specific venue, with specific people. The performance is the unit worth remembering, not only the artist.</p></div>
-    <div><h2>The Solution</h2><p>A social app built around the live set. Log and rate individual performances at festivals, clubs and venues, rank them against each other, and see what your friends and Crews have been dancing to.</p></div>
-  </div>
-  <section class="sec">
-    <h2>What it does</h2>
-    <ul class="cols">
-      <li>Log and rate individual DJ sets</li><li>Rank favourite DJs and performances</li>
-      <li>Compare one artist’s sets at different venues</li><li>Discover artists, festivals and venues nearby</li>
-      <li>Personalised artist recommendations</li><li>Explore sets your friends attended</li>
-      <li>Share photos and video from the night</li><li>Tag friends who were at the same set</li>
-      <li>Save artists and sets to a want-to-see list</li><li>Form groups called Crews</li>
-      <li>Solo and Crew leaderboards</li><li>Earn engagement points called Spins</li>
-    </ul>
+
+  <section class="sec why">
+    <h2>Why I Built It</h2>
+    <div>
+      <p>As someone who regularly attends electronic music festivals and live events, I noticed how often my friends and I would compare sets, exchange artist recommendations, and reminisce about performances without having a dedicated platform to do so.</p>
+      <p>Disko grew out of a desire to bring those conversations into one place and extend the community that exists on the dance floor beyond the event itself.</p>
+    </div>
   </section>
+
+  <div class="cis">
+    <div><h2>The Challenge</h2><p>Music discovery platforms primarily focus on recorded music, while the social experience of attending live performances remains fragmented across social media, camera rolls, and group chats.</p></div>
+    <div><h2>The Insight</h2><p>Fans don’t experience an artist the same way twice. The venue, crowd, setlist, production, and people around them make every performance unique. The individual set deserves its own identity.</p></div>
+    <div><h2>The Solution</h2><p>A community-driven platform that allows fans to document and rank live performances, discover artists through their social circles, and build a digital history of their experiences in electronic music.</p></div>
+  </div>
+
   <section class="sec">
-    <h2>Brand identity</h2>
-    <p class="lede">Bold and playful, drawn from nightlife, vinyl and festival culture. The wordmark turns the O in DISKO into a record, and a cast of characters gives each feature in the app a face.</p>
+    <h2>The Product Experience</h2>
+    <div class="void exp">
+      <div><img src="media/disko-exp-log.webp" alt="Disko rankings screen showing three sets logged and ratings buckets" loading="lazy" width="390" height="845"><h3>Log &amp; Rank</h3><p>Document individual DJ sets, compare performances, and build personal artist rankings.</p></div>
+      <div><img src="media/disko-exp-discover.webp" alt="Disko discover screen with artist suggestions near Miami" loading="lazy" width="390" height="845"><h3>Discover</h3><p>Find new artists, upcoming events, and personalized recommendations.</p></div>
+      <div><img src="media/disko-exp-connect.webp" alt="Disko feed showing friends’ activity and tags" loading="lazy" width="390" height="845"><h3>Connect</h3><p>Follow friends, create Crews, and explore shared festival experiences.</p></div>
+      <div><img src="media/disko-exp-engage.webp" alt="Disko charts screen with Spins and a leaderboard" loading="lazy" width="390" height="845"><h3>Engage</h3><p>Earn Spins, participate in leaderboards, and share memories from live events.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="void tryit">
+      <img src="media/char-dj.webp" alt="" width="300" height="300">
+      <div><h2>Try the working prototype</h2><p>Disko runs in the browser. Create an account, log a set and see how rankings, Crews and Spins come together.</p></div>
+      <a class="btn light" href="https://dj-app-coral.vercel.app/" target="_blank" rel="noopener">Open Disko ↗</a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Brand Identity &amp; Creative Direction</h2>
+    <p class="lede" style="margin-bottom:12px">Disko’s visual identity draws inspiration from vinyl culture, festival graphics, nightlife, and the playful energy of electronic music communities.</p>
+    <p style="max-width:46em;margin:0 0 12px">The vibrant color palette contrasts with a dark interface to evoke the atmosphere of live music environments, while hand-drawn typography and illustrated characters give the brand an approachable, personality-driven identity.</p>
+    <p style="max-width:46em;margin:0 0 32px">The goal was to create a brand that felt like an extension of festival culture rather than another conventional social media platform.</p>
+    <h3 class="lab">Logo &amp; Wordmark</h3>
     <div class="brand-row">
       <figure class="void fill"><img src="media/disko-wordmark.webp" alt="DISKO wordmark with a vinyl record as the letter O" loading="lazy"></figure>
       <figure><img src="media/disko-icon.webp" alt="Disko app icon: a vinyl record on an amber-to-pink gradient" loading="lazy" width="1024" height="1024"></figure>
     </div>
     <div class="brand-2">
-      <figure class="void"><img src="media/disko-cast.webp" alt="Nine hand-drawn characters: venue, DJ, festival, heart, comment, save, tag, pin and camera" loading="lazy"><figcaption>The cast: venue, DJ, festival, heart, comment, save, tag, pin and camera.</figcaption></figure>
-      <div class="void kit">
+      <div><h3 class="lab">Character System</h3>
+      <figure class="void" style="padding:clamp(16px,2.4vw,32px)"><img src="media/disko-cast.webp" alt="Nine hand-drawn characters: venue, DJ, festival, heart, comment, save, tag, pin and camera" loading="lazy" style="width:100%;height:auto"><figcaption>Each feature gets a face: venue, DJ, festival, heart, comment, save, tag, pin and camera.</figcaption></figure></div>
+      <div style="display:flex;flex-direction:column"><h3 class="lab">Color &amp; Typography</h3>
+      <div class="void kit" style="flex:1">
         <h3>Colour</h3>
         <div class="swatches" role="list" aria-label="Brand colours">
           <div class="sw" role="listitem" style="background:#ff3d22;color:#fff">Orange<span>#ff3d22</span></div>
@@ -299,10 +358,74 @@ footer p{margin:0;max-width:46em}
           <div><span style="font-family:'Patrick Hand',cursive">Aa</span><b>Patrick Hand</b><small>Labels &amp; scores</small></div>
         </div>
         <p class="say">Rank every DJ set you’ve ever heard.</p>
-      </div>
+      </div></div>
     </div>
   </section>
-  <p class="note" style="margin-top:40px">Disko is an independent prototype in development, not a launched product.</p>
+
+  <section class="sec">
+    <h2>Community &amp; Growth Strategy</h2>
+    <p class="lede" style="margin-bottom:12px">Disko’s proposed growth strategy centers on the existing behaviors of electronic music fans: sharing festival experiences, debating favorite performances, and discovering artists through friends.</p>
+    <p style="max-width:46em;margin:0 0 32px">The platform is designed to encourage organic growth through shareable rankings, collaborative Crews, personalized recommendations, and user-generated content, with potential opportunities for festival partnerships, artist collaborations, and event-based activations.</p>
+    <h3 class="lab">Proposed campaign concepts</h3>
+    <div class="concepts">
+      <div><img src="media/char-festival.webp" alt="" width="300" height="300"><h3>Your Festival Wrapped</h3><p>Personalized recaps of a user’s festival season – sets logged, top-rated performances and favorite artists – built to be shared.</p></div>
+      <div><img src="media/char-heart.webp" alt="" width="300" height="300"><h3>Rate the Night</h3><p>Festival-specific campaigns that prompt attendees to log and rank performances while the night is still fresh.</p></div>
+      <div><img src="media/char-venue.webp" alt="" width="300" height="300"><h3>Crew Leaderboards</h3><p>Friendly competition between groups of festivalgoers, rewarding Crews that log and attend together.</p></div>
+      <div><img src="media/char-dj.webp" alt="" width="300" height="300"><h3>Shareable DJ Rankings</h3><p>Branded graphics designed for Instagram Stories, turning personal rankings into word of mouth.</p></div>
+      <div><img src="media/char-pin.webp" alt="" width="300" height="300"><h3>Festival Activations</h3><p>QR codes and on-site experiences that encourage fans to log their sets in real time.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Social Campaign Concepts</h2>
+    <p class="lede">How Disko could show up on Instagram Stories: three concept mockups built from the brand system.</p>
+    <div class="void mocks">
+      <div class="mock m1">
+        <div class="mk">DISKO · 2026</div>
+        <div class="mh">Your<br>Festival<br>Wrapped</div>
+        <div class="ms"><b>14</b><span>sets logged</span></div>
+        <div class="ms"><b>9.3</b><span>top set · Fisher</span></div>
+        <div class="ms"><b>3</b><span>festivals this season</span></div>
+        <img src="media/char-festival.webp" alt="" class="mc">
+        <div class="mcta">Get your Wrapped on Disko</div>
+      </div>
+      <div class="mock m2">
+        <div class="mk">DISKO</div>
+        <div class="mh">Rate<br>the Night</div>
+        <div class="msub">Who closed it best?</div>
+        <div class="poll"><span>Fisher</span><b>9.3</b></div>
+        <div class="poll"><span>Keinemusik</span><b>9.5</b></div>
+        <div class="poll"><span>Chris Lake</span><b>8.9</b></div>
+        <img src="media/char-heart.webp" alt="" class="mc">
+        <div class="mcta">Log your sets →</div>
+      </div>
+      <div class="mock m3">
+        <div class="mk">DISKO</div>
+        <div class="mh">My Top 5<br>Sets</div>
+        <ol class="top">
+          <li><span>Keinemusik</span><b>9.5</b></li>
+          <li><span>Fisher</span><b>9.3</b></li>
+          <li><span>Carl Cox</span><b>9.2</b></li>
+          <li><span>Chris Lake</span><b>8.9</b></li>
+          <li><span>Charlotte de Witte</span><b>8.7</b></li>
+        </ol>
+        <img src="media/char-dj.webp" alt="" class="mc">
+        <div class="mcta">Rank yours on Disko</div>
+      </div>
+    </div>
+    <p class="note" style="margin-top:14px">Concept mockups with sample data – not live campaigns.</p>
+  </section>
+
+  <section class="sec">
+    <h2>My Contributions</h2>
+    <ul class="cols">
+      <li>Concept development and product positioning</li><li>Brand identity and creative direction</li>
+      <li>User experience and feature development</li><li>Community engagement and growth strategy</li>
+      <li>Interactive prototype development, using AI-assisted development tools</li><li>Character system and visual assets</li>
+    </ul>
+    <div class="btns" style="margin-top:32px"><a class="btn" href="https://dj-app-coral.vercel.app/" target="_blank" rel="noopener">Explore the prototype ↗</a></div>
+    <p class="note" style="margin-top:20px">Disko is an independent prototype in development, not a launched product. Artist and festival names in the app and mockups are sample data; no affiliation is implied.</p>
+  </section>
   <div class="next"><a href="#longest-table"><small>Next</small><span>The Longest Table →</span></a></div>
 </article>
 
