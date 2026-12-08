@@ -104,6 +104,22 @@ figcaption{font-size:14px;color:var(--mut);margin-top:10px}
 .cnav{display:flex;gap:10px;margin-top:14px}
 .cbtn{width:44px;height:44px;border-radius:50%;border:1px solid var(--ink);background:transparent;color:var(--ink);font:18px/1 "Inter Tight",sans-serif;cursor:pointer}
 .cbtn:hover{background:var(--ink);color:var(--bg)}
+.hero2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,4.5vw,72px);align-items:center}
+.hero2 .tag{font-size:clamp(20px,1.9vw,25px)}
+.collage{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.collage img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:22px 0 0;padding:0}
+.chips li{border:1px solid var(--ink);border-radius:999px;padding:6px 14px;font-size:14px;line-height:1.3}
+.big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin:clamp(36px,5vw,64px) 0 0}
+.big>div{border-top:1px solid var(--ink);padding-top:16px}
+.big small{display:block;font-size:15px;font-weight:500}
+.big strong{display:block;font-weight:300;font-size:clamp(64px,9vw,136px);line-height:.95;letter-spacing:-.035em;margin:10px 0 8px;white-space:nowrap}
+.big span{display:block;font-size:16px;color:var(--mut);max-width:26em}
+.big.one{grid-template-columns:minmax(0,1fr);margin:0}
+.big.one strong{font-size:clamp(56px,7vw,104px)}
+.take{margin-top:clamp(48px,7vw,96px);padding:clamp(26px,4vw,52px);background:var(--soft)}
+.take h2{font-size:16px;font-weight:600;margin:0 0 12px}
+.take>p:first-of-type{font-weight:300;font-size:clamp(22px,2.3vw,31px);line-height:1.3;margin:0;max-width:34em;text-wrap:balance}
 /* disko */
 .cover{margin:clamp(36px,5vw,64px) 0 0}.cover img{width:100%;height:auto}
 .void{background:#08070a;color:#efeadf}
@@ -167,12 +183,14 @@ footer p{margin:0;max-width:46em}
   .swatches{grid-template-columns:repeat(4,minmax(0,1fr))}
   .skills{grid-template-columns:repeat(2,minmax(0,1fr))}
   .me-top{grid-template-columns:minmax(0,1fr)}
+  .hero2{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:700px){
   .grid,.plates,.duo{grid-template-columns:minmax(0,1fr);gap:40px}
   .plates{gap:22px}
   .cols{grid-template-columns:minmax(0,1fr)}
   .split{grid-template-columns:minmax(0,1fr)}
+  .big{grid-template-columns:minmax(0,1fr)}
   .strip figure{flex-basis:78%}
   .tile.wide .ph{aspect-ratio:4/3}
   .screens{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
@@ -220,7 +238,7 @@ footer p{margin:0;max-width:46em}
     <a class="tile" href="#longest-table"><div class="ph"><img src="media/thumb-table.jpg" alt="Guests sharing a meal along one long outdoor table at dusk"></div><h3>The Longest Table</h3><p>SugarWare · Experiential marketing</p></a>
     <a class="tile" href="#music-is-the-answer"><div class="ph"><img src="media/thumb-music.jpg" alt="Green lasers over a festival crowd with the words music is the answer"></div><h3>Music Is the Answer</h3><p>Festival edit · Short-form video</p></a>
     <a class="tile" href="#sugarware"><div class="ph"><img src="media/thumb-product.jpg" alt="Two SugarWare water bottles floating in a turquoise pool"></div><h3>Pack Green, Eat Clean</h3><p>SugarWare · Brand &amp; product photography</p></a>
-    <a class="tile" href="#genius-cat-books"><div class="ph"><img src="media/thumb-gcb.jpg" alt="The Monster Emotions picture book on a bright cartoon hillside"></div><h3>Genius Cat Books</h3><p>Social media · Campaigns &amp; giveaways</p></a>
+    <a class="tile" href="#genius-cat-books"><div class="ph"><img src="media/thumb-gcb.jpg" alt="The Monster Emotions picture book on a bright cartoon hillside"></div><h3>Genius Cat Books</h3><p>Social media marketing · Campaigns &amp; storytelling</p></a>
     <a class="tile" href="#in-the-crowd"><div class="ph"><img src="media/thumb-crowd.jpg" alt="A festival main stage glowing red and orange over the crowd"></div><h3>In the Crowd</h3><p>Live music recap · Video</p></a>
     <a class="tile wide" href="#choose-tulane"><div class="ph"><img src="media/thumb-tulane-wide.jpg" alt="Five frames from a vertical video reading Choose Tulane over student photos"></div><h3>Choose Tulane</h3><p>Social concept · Vertical video</p></a>
   </div>
@@ -392,29 +410,50 @@ footer p{margin:0;max-width:46em}
 
 <!-- GENIUS CAT BOOKS -->
 <article data-view="genius-cat-books" class="wrap case" hidden>
-  <h1>Genius Cat Books</h1>
-  <p class="tag">Making children’s books into content teachers and parents want to share.</p>
-  <ul class="credits">
-    <li><b>Role</b> – Social media intern: Instagram campaigns, content &amp; teacher giveaways</li>
-    <li><b>Genius Cat Books</b> – Independent children’s publisher · Miami · Jun 2024 – Jul 2025</li>
-    <li><b>Books</b> – Words by Karen Kilpatrick, pictures by Germán Blanco</li>
-  </ul>
-  <div class="stats" style="margin-top:36px;grid-template-columns:minmax(0,1fr)"><div style="max-width:420px"><strong>600%+</strong><span>Increase in Instagram engagement that my campaigns contributed to</span></div></div>
+  <div class="hero2">
+    <div>
+      <h1>Genius Cat Books</h1>
+      <p class="tag">Turning children’s literature into engaging social content through digital storytelling, interactive campaigns and community-driven marketing.</p>
+      <ul class="credits">
+        <li><b>Role</b> – Social Media Marketing Intern | Content Creation, Campaign Strategy &amp; Community Engagement</li>
+        <li><b>Genius Cat Books</b> – Independent children’s publisher · Miami · Jun 2024 – Jul 2025</li>
+        <li><b>Books</b> – Words by Karen Kilpatrick, pictures by Germán Blanco</li>
+      </ul>
+      <ul class="chips" aria-label="Skills">
+        <li>Content Strategy</li><li>Social Media Marketing</li><li>Graphic Design</li><li>Digital Storytelling</li><li>Community Engagement</li>
+      </ul>
+    </div>
+    <div class="collage" aria-label="Selected Genius Cat Books posts">
+      <img src="media/gcb-07.jpg" alt="Monster Emotions book cover post" width="1080" height="1080">
+      <img src="media/gcb-05.jpg" alt="ROAAARRR carousel slide" width="1080" height="1080">
+      <img src="media/gcb-01.jpg" alt="Meet Monster carousel slide" width="1080" height="1080">
+      <img src="media/gcb-04.jpg" alt="Monster gets angrier carousel slide" width="1080" height="1080">
+    </div>
+  </div>
+  <div class="big">
+    <div><small>Instagram engagement growth</small><strong>600%+</strong><span>Growth contributed to through social media campaigns</span></div>
+    <div><small>Giveaway engagement</small><strong>~148</strong><span>Comments on a single teacher giveaway</span></div>
+  </div>
   <div class="cis">
-    <div><h2>The Challenge</h2><p>Grow real engagement for an independent children’s publisher on Instagram, where a book cover alone rarely stops the scroll.</p></div>
-    <div><h2>The Insight</h2><p>Teachers and parents are the audience that shares. Give them something to take part in, and a story worth swiping through.</p></div>
-    <div><h2>The Solution</h2><p>Teacher giveaways that invited the community in, and story-led carousels that walk through a book page by page – so the post works like a mini read-aloud.</p></div>
+    <div><h2>The Challenge</h2><p>Increase brand awareness and Instagram engagement for an independent children’s book publisher while reaching parents and educators who influence purchasing decisions.</p></div>
+    <div><h2>The Insight</h2><p>Rather than simply promoting books through cover images, social content could give audiences a preview of the reading experience and create opportunities for meaningful interaction with the brand.</p></div>
+    <div><h2>The Solution</h2><p>Developed interactive giveaway campaigns targeting educators and narrative-driven Instagram carousels that transformed existing book illustrations and story excerpts into engaging, shareable promotional content.</p></div>
   </div>
   <section class="sec">
-    <h2>Teacher giveaway</h2>
+    <h2>Educator Engagement Campaign</h2>
     <div class="split">
       <figure><img src="media/gcb-giveaway.jpg" alt="P.I. Butterfly giveaway post: three books and a Mini Mystery case file" loading="lazy" width="1080" height="1080"></figure>
-      <div><p class="lede" style="margin:0 0 14px">The P.I. Butterfly giveaway offered three books plus a hands-on Mini Mystery case file to solve, a prize built for classrooms.</p><p class="note">Giveaways like this one were aimed at teachers, turning followers into participants and bringing the books into schools.</p></div>
+      <div>
+        <p class="lede" style="margin:0 0 14px">Designed an Instagram giveaway targeting teachers and educators, featuring three P.I. Butterfly books and an interactive mystery activity for classroom use.</p>
+        <p style="margin:0 0 28px;max-width:40em">The campaign was designed to encourage audience participation, strengthen relationships with educators, and introduce the series to potential new readers.</p>
+        <div class="big one"><div><small>Campaign result</small><strong>~148</strong><span>Comments on a single Instagram post</span></div></div>
+      </div>
     </div>
   </section>
   <section class="sec">
-    <h2>Story carousel: Monster Emotions</h2>
-    <p class="lede">A seven-slide carousel that tells the book’s story – Monster swallows his feelings instead of talking about them – and ends on the cover.</p>
+    <h2>Digital Storytelling: Monster Emotions</h2>
+    <p class="lede" style="margin-bottom:12px">Created a seven-slide Instagram carousel using selected story excerpts and existing illustrations to give audiences a preview of Monster Emotions.</p>
+    <p style="max-width:46em;margin:0 0 28px">By adapting snippets of the book into a swipeable narrative, the campaign was designed to capture attention, build curiosity, and encourage parents and educators to explore the full book. The concept transformed traditional product promotion into an interactive storytelling experience tailored to social media.</p>
     <div class="carousel">
       <div class="strip" tabindex="0" aria-label="Monster Emotions carousel">
         <figure><img src="media/gcb-01.jpg" alt="Monster Emotions carousel slide 1 of 7: Meet Monster!" loading="lazy" width="1080" height="1080"><figcaption>1 / 7</figcaption></figure>
@@ -427,7 +466,12 @@ footer p{margin:0;max-width:46em}
       </div>
       <div class="cnav"><button type="button" class="cbtn" data-dir="-1" aria-label="Previous slide">←</button><button type="button" class="cbtn" data-dir="1" aria-label="Next slide">→</button></div>
     </div>
-    <p class="note" style="margin-top:18px">Illustrations © Germán Blanco / Genius Cat Books, shown as examples of the content I worked on.</p>
+  </section>
+  <p class="note" style="margin-top:32px"><b style="font-weight:600;color:var(--ink)">My work:</b> campaign concepts and strategy, giveaway design, and selecting and adapting story excerpts and illustrations into the carousel format. <b style="font-weight:600;color:var(--ink)">Not mine:</b> the original book illustrations (© Germán Blanco) and story text (© Karen Kilpatrick), published by Genius Cat Books.</p>
+  <section class="take">
+    <h2>Key Takeaway</h2>
+    <p>This experience taught me how to turn existing creative assets into platform-specific content, build campaigns around audience interests, and use storytelling to drive engagement and strengthen brand communities.</p>
+    <p class="note" style="margin-top:14px">The same skills carry straight into festival and artist marketing: understanding an audience, repurposing existing creative, and building campaigns that people want to take part in.</p>
   </section>
   <div class="next"><a href="#in-the-crowd"><small>Next</small><span>In the Crowd →</span></a></div>
 </article>
