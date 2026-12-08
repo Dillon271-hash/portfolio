@@ -734,169 +734,19 @@ footer p{margin:0;max-width:46em}
   .gc-give{rotate:1.5deg;width:92%;padding:8px 8px 44px}
   .gc-give figcaption{font-size:18px}
 }
-/* ===== Custom video player (In the Crowd, Choose Tulane) ===== */
-.vp{position:relative;overflow:hidden;background:#000;color:#fff;isolation:isolate}
-.vp video{display:block;width:100%;height:100%;object-fit:contain;max-height:none;cursor:pointer}
-.vp svg{width:22px;height:22px;fill:currentColor}
-.vp svg .ln{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.vp-big{position:absolute;inset:auto auto 50% 50%;translate:-50% 50%;display:flex;align-items:center;gap:12px;padding:12px 22px 12px 14px;border:0;border-radius:999px;background:#ffffffeb;color:#0b0a0d;font:500 15px/1 "Inter Tight",sans-serif;letter-spacing:.01em;cursor:pointer;box-shadow:0 10px 40px -10px #0008;transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .3s,background .2s}
-.vp-big svg{width:34px;height:34px;padding:8px;border-radius:50%;background:#0b0a0d;color:#fff}
-.vp-big:hover{transform:scale(1.05)}
-.vp-big:focus-visible,.vp-bar button:focus-visible,.vp-prog:focus-visible{outline:2px solid #fff;outline-offset:3px}
-.vp.is-on .vp-big{opacity:0;pointer-events:none;transform:scale(.9)}
-.vp-bar{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:10px;padding:28px 14px 12px;background:linear-gradient(#0000,#000a);opacity:0;pointer-events:none;transition:opacity .35s}
-.vp.is-on .vp-bar{opacity:1;pointer-events:auto}
-.vp.is-on.idle .vp-bar{opacity:0}
-.vp.is-on.idle,.vp.is-on.idle video{cursor:none}
-.vp-bar button{display:grid;place-items:center;width:38px;height:38px;border:0;border-radius:50%;background:none;color:#fff;cursor:pointer;flex:none}
-.vp-bar button:hover{background:#ffffff26}
-.vp-prog{position:relative;flex:1;height:22px;cursor:pointer;touch-action:none}
-.vp-prog::before,.vp-prog i{content:"";position:absolute;left:0;top:50%;height:3px;translate:0 -50%;border-radius:3px}
-.vp-prog::before{right:0;background:#ffffff40}
-.vp-prog i{background:#fff;width:0}
-.vp-time{font:400 13px/1 "Inter Tight",sans-serif;font-variant-numeric:tabular-nums;opacity:.85;white-space:nowrap}
-.vp:fullscreen{display:grid;place-items:center}
-.vp:fullscreen video{height:100%;width:100%}
-@media (max-width:520px){.vp-time{display:none}.vp-big{font-size:14px}}
-
-/* ===== In the Crowd ===== */
-:root:has(.itc:not([hidden])){color-scheme:dark}
-.itc{--o:#ff7a3a;--vi:#8d7bff}
-.itc-k{font:500 12px/1.3 "Inter Tight",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--o);margin:0 0 14px}
-.itc .itc-h1{font:200 clamp(60px,12.5vw,210px)/.84 "Inter Tight",sans-serif;letter-spacing:-.055em;margin:0 0 0 -.04em;color:var(--ink)}
-.itc-sub{font:300 clamp(20px,2.2vw,30px)/1.25 "Inter Tight",sans-serif;color:var(--mut);margin:clamp(14px,1.6vw,24px) 0 0}
-.itc-stage{position:relative;overflow-x:clip;margin:clamp(30px,4.5vw,64px) calc(50% - 50vw) 0;padding:0 clamp(0px,2vw,28px);display:grid;place-items:center}
-.vp-glow{position:absolute;left:50%;top:50%;width:min(112%,168vh);aspect-ratio:16/9;translate:-50% -50%;filter:blur(80px) saturate(1.6);opacity:.55;pointer-events:none;z-index:0}
-.itc-vp{width:min(100%,152vh);aspect-ratio:16/9;border-radius:6px;z-index:1;box-shadow:0 50px 120px -50px #000}
-.itc-vp:not(.is-on)::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 60%,#0000 40%,#0007);pointer-events:none;z-index:0}
-.itc-vp .vp-big{z-index:2}
-.itc-vp .vp-bar{z-index:2}
-.itc-cred{display:grid;grid-template-columns:1fr 1fr 2fr;gap:clamp(16px,3vw,48px);margin:clamp(40px,5vw,72px) 0 0;padding-top:20px;border-top:1px solid var(--line)}
-.itc-cred dt{font:500 11px/1.3 "Inter Tight",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);margin-bottom:6px}
-.itc-cred dd{margin:0;font-size:15px;line-height:1.5;max-width:34em}
-.itc-why{margin-top:clamp(80px,11vw,160px);max-width:1040px}
-.itc-q{font:300 clamp(24px,2.9vw,42px)/1.3 "Inter Tight",sans-serif;letter-spacing:-.012em;margin:0;text-wrap:pretty}
-.itc-cut{margin-top:clamp(90px,12vw,170px)}
-.itc-cut-h{display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap}
-.itc .itc-h2{font:200 clamp(40px,5vw,76px)/1 "Inter Tight",sans-serif;letter-spacing:-.04em;margin:0}
-.itc-cut-h p{margin:0;color:var(--mut);font-size:15px}
-.itc-tl{position:relative;margin:28px 0 0;padding:26px 0 24px}
-.itc-strip{position:relative;display:flex;width:100%;height:clamp(48px,6vw,84px);padding:0;border:0;background:#000;cursor:pointer;gap:2px;border-radius:4px;overflow:hidden}
-.itc-strip span{position:relative;min-width:0;overflow:hidden}
-.itc-strip img{width:100%;height:100%;object-fit:cover;filter:saturate(1.15);transition:filter .3s,transform .4s}
-.itc-strip:hover img{filter:saturate(1.15) brightness(.75)}
-.itc-strip span:hover img{filter:saturate(1.3) brightness(1.1);transform:scale(1.06)}
-.itc-strip:focus-visible{outline:2px solid var(--o);outline-offset:4px}
-.itc-ph{position:absolute!important;top:-6px;bottom:-6px;left:0;width:2px;background:#fff;box-shadow:0 0 12px #fff;pointer-events:none;overflow:visible!important}
-.itc-marks{list-style:none;margin:0;padding:0;position:absolute;left:0;right:0;top:0;height:20px}
-.itc-marks li{position:absolute;top:0;font:500 11px/1 "Inter Tight",sans-serif;letter-spacing:.12em;color:var(--o);padding-left:7px;border-left:1px solid var(--o);height:18px;line-height:18px}
-.itc-scale{position:absolute;left:0;right:0;bottom:0;height:16px}
-.itc-scale span{position:absolute;font:400 11px/16px "Inter Tight",sans-serif;color:var(--mut);font-variant-numeric:tabular-nums}
-.itc-notes{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,5vw,72px) clamp(20px,3vw,44px);margin-top:clamp(44px,5vw,72px)}
-.itc-notes figure{overflow:hidden;border-radius:4px;margin-bottom:18px;background:#000}
-.itc-notes img{width:100%;height:auto;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.itc-notes>div:hover img{transform:scale(1.035)}
-.itc-tc{display:inline-flex;align-items:center;gap:8px;padding:0;border:0;background:none;color:var(--o);font:500 12px/1 "Inter Tight",sans-serif;letter-spacing:.16em;cursor:pointer;font-variant-numeric:tabular-nums}
-.itc-tc span{font-size:9px;opacity:0;translate:-4px 0;transition:.25s}
-.itc-tc:hover span,.itc-tc:focus-visible span{opacity:1;translate:0 0}
-.itc-notes h3{font:400 clamp(22px,2vw,28px)/1.2 "Inter Tight",sans-serif;letter-spacing:-.015em;margin:10px 0 8px}
-.itc-notes p{margin:0;color:var(--mut);font-size:16px;line-height:1.6;max-width:34em}
-.itc-notes>div:nth-child(even){margin-top:clamp(0px,7vw,110px)}
-.rv-js .itc .rv,.rv-js .ct .rv{opacity:0;translate:0 24px;transition:opacity .9s cubic-bezier(.2,.7,.2,1),translate .9s cubic-bezier(.2,.7,.2,1)}
-.rv-js .itc .rv.in,.rv-js .ct .rv.in{opacity:1;translate:0 0}
-@media (max-width:760px){
-  .itc-stage{padding:0}
-  .itc-vp{border-radius:0}
-  .itc-cred{grid-template-columns:1fr;gap:16px}
-  .itc-notes{grid-template-columns:1fr}
-  .itc-notes>div:nth-child(even){margin-top:0}
-  .itc-marks li{font-size:10px;padding-left:4px}
-}
-/* ===== Choose Tulane ===== */
-:root:has(.ct:not([hidden])){--bg:light-dark(#f1ebde,#11130f);--line:light-dark(#d9d0bd,#2a2d27)}
-.ct{overflow-x:clip;--tg:light-dark(#2f5a42,#9cc3a6);--TG:#2f5a42;--sage:#8aa585;--sky:#7fb0c4;--cr:#f1ebde;--amber:#e9a03b;--pencil:#d8392b}
-.ct::before{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.35;mix-blend-mode:multiply;
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .25 0 0 0 0 .22 0 0 0 0 .15 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.ct-k{font:600 12px/1.3 Oswald,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--tg);margin:0 0 16px}
-.ct-grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,29vw,410px);gap:clamp(40px,6vw,100px);align-items:start}
-.ct .ct-h1{font:600 clamp(76px,10.4vw,170px)/.84 Oswald,sans-serif;text-transform:uppercase;letter-spacing:-.01em;color:var(--tg);margin:0}
-.ct-h1 span{display:block}
-.ct-sub{font:500 clamp(24px,2.5vw,36px)/1.2 Fraunces,Georgia,serif;letter-spacing:-.01em;margin:clamp(18px,2vw,28px) 0 18px;max-width:17em;text-wrap:balance}
-.ct-note{font-size:15px;color:var(--mut);max-width:34em;margin:0 0 22px}
-.ct-cred{display:flex;flex-wrap:wrap;gap:10px 28px;margin:0}
-.ct-cred div{display:flex;gap:10px;align-items:baseline}
-.ct-cred dt{font:600 11px/1 Oswald,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--tg)}
-.ct-cred dd{margin:0;font-size:15px}
-/* phone */
-.ct-side{position:sticky;top:24px;padding-top:8px}
-.ct-phone{position:relative;padding:0 6%}
-.ct-vp{aspect-ratio:9/16;width:100%;border-radius:26px;box-shadow:0 0 0 7px #161613,0 40px 70px -30px #1d211c99;z-index:2}
-.ct-vp .vp-big{inset:auto auto 18% 50%;translate:-50% 0;white-space:nowrap}
-.ct-vp .vp-bar{padding-bottom:14px}
-.ct-print{position:absolute;width:62%;height:auto;border:7px solid #fbf8f1;border-bottom-width:24px;box-shadow:0 14px 30px -14px #1d211c88;z-index:1;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
-.ct-print.p1{left:-26%;top:16%;rotate:-9deg}
-.ct-print.p2{right:-13%;bottom:14%;rotate:7deg}
-.ct-phone:hover .p1{transform:translateX(-10px)}.ct-phone:hover .p2{transform:translateX(10px)}
-.ct-tag{position:relative;z-index:2;text-align:center;margin:22px 0 0;font:500 12px/1 Oswald,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
-/* why */
-.ct-why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.6vw,36px);margin-top:clamp(64px,8vw,120px);padding-top:22px;border-top:1.5px solid var(--tg)}
-.ct-why h2{font:600 clamp(20px,1.7vw,24px)/1.1 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.02em;color:var(--tg);margin:0 0 10px}
-.ct-why p{margin:0;font-size:16px;line-height:1.55}
-/* contact sheet */
-.ct .ct-h2{font:600 clamp(36px,4.2vw,64px)/.95 Oswald,sans-serif;text-transform:uppercase;letter-spacing:-.005em;color:var(--tg);margin:0;text-wrap:balance}
-.ct-contact{margin-top:clamp(80px,10vw,140px)}
-.ct-cs-h{display:flex;justify-content:space-between;align-items:end;gap:14px 30px;flex-wrap:wrap;margin-bottom:24px}
-.ct-cs-h p{margin:0;font-size:15px;color:var(--mut);max-width:22em}
-.ct-sheet{--sp:repeating-linear-gradient(90deg,#f1ebde 0 9px,transparent 9px 22px);list-style:none;margin:0;padding:28px clamp(10px,1.4vw,18px) 46px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px clamp(8px,1vw,14px);background:#1c1b18;border-radius:3px;position:relative;box-shadow:0 30px 60px -36px #1d211c}
-.ct-sheet::before,.ct-sheet::after{content:"";position:absolute;left:12px;right:12px;height:7px;background:var(--sp);border-radius:2px;opacity:.9}
-.ct-sheet::before{top:9px}.ct-sheet::after{bottom:9px}
-.ct-sheet li{position:relative}
-.ct-sheet button{display:block;width:100%;padding:0;border:0;background:none;cursor:pointer;position:relative}
-.ct-sheet img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;transition:filter .3s,transform .3s}
-.ct-sheet button:hover img{filter:brightness(1.08);transform:scale(1.03)}
-.ct-sheet button:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
-.ct-sheet span{position:absolute;left:0;bottom:-21px;font:500 11px/1 Oswald,sans-serif;letter-spacing:.14em;color:var(--amber)}
-.ct-sheet li::after{content:"";position:absolute;inset:-7px -6px;border:3px solid var(--pencil);border-radius:46% 54% 42% 58%/30% 26% 34% 28%;rotate:-2deg;opacity:0;scale:1.08;transition:opacity .2s,scale .25s;pointer-events:none}
-.ct-sheet li.now::after{opacity:1;scale:1}
-/* strategy */
-.ct-strat{margin-top:clamp(90px,11vw,150px);display:grid;grid-template-columns:minmax(0,1fr) clamp(220px,22vw,300px);gap:28px clamp(24px,4vw,56px);align-items:start}
-.ct-strat .ct-h2{grid-column:1/-1;max-width:12em}
-.ct-frames{grid-column:2;grid-row:2;display:grid;grid-template-columns:1fr 1fr;gap:14px;padding-top:6px}
-.ct-frames figure{position:relative}
-.ct-frames img{width:100%;height:auto;border-radius:12px;box-shadow:0 0 0 4px #161613}
-.ct-frames figure:nth-child(1){rotate:-2.5deg}.ct-frames figure:nth-child(2){rotate:2.5deg;margin-top:28px}
-.ct-frames figcaption{position:absolute;left:10px;bottom:8px;font:600 11px/1 Oswald,sans-serif;letter-spacing:.14em;color:#fff;background:#161613cc;padding:4px 6px;border-radius:3px}
-.ct-moves{grid-column:1;grid-row:2;list-style:none;margin:0;padding:0}
-.ct-moves li{display:grid;grid-template-columns:64px minmax(0,1fr);column-gap:18px;padding:20px 0;border-top:1px solid var(--line)}
-.ct-moves li:last-child{border-bottom:1px solid var(--line)}
-.ct-moves button{grid-row:1/3;align-self:start;padding:5px 0;border:1.5px solid var(--tg);border-radius:999px;background:none;color:var(--tg);font:600 12px/1 Oswald,sans-serif;letter-spacing:.1em;cursor:pointer;transition:background .2s,color .2s}
-.ct-moves button:hover,.ct-moves button:focus-visible{background:var(--tg);color:var(--bg)}
-.ct-moves h3{font:600 clamp(19px,1.6vw,23px)/1.15 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.02em;margin:0 0 6px}
-.ct-moves p{margin:0;font-size:16px;line-height:1.55;color:var(--mut);max-width:36em}
-/* opening build: CHOOSE, then TULANE, two beats apart */
-@media (prefers-reduced-motion:no-preference){
-  .ct:not([hidden]) .ct-h1 span{animation:ct-in .5s cubic-bezier(.2,.8,.2,1) both}
-  .ct:not([hidden]) .ct-h1 span+span{animation-delay:.65s}
-}
-@keyframes ct-in{from{opacity:0;transform:translateY(.12em) scale(.98)}}
-@media (max-width:900px){
-  .ct-grid{display:flex;flex-direction:column;gap:0}
-  .ct-main{display:contents}
-  .ct-hero{order:1}
-  .ct-side{order:2;position:static;width:min(100%,330px);margin:44px auto 0;padding:0}
-  .ct-why{order:3}.ct-contact{order:4}.ct-strat{order:5}
-  .ct-why{grid-template-columns:1fr;gap:22px}
-  .ct-print.p1{left:-18%}.ct-print.p2{right:-16%}
-}
-@media (max-width:640px){
-  .ct-sheet{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 10px}
-  .ct-strat{grid-template-columns:1fr}
-  .ct-frames{grid-column:1;grid-row:auto;position:static;grid-template-columns:1fr 1fr;max-width:340px}
-  .ct-frames figure:nth-child(2){margin-top:18px}
-  .ct-moves{grid-row:auto}
-  .ct-print{display:none}
-  .ct-side{width:min(86%,320px)}
-}
+/* ===== Video pages (In the Crowd, Choose Tulane) ===== */
+:root:has(.vw:not([hidden])){color-scheme:dark}
+.vw .tag{color:var(--mut);margin-bottom:0}
+.vw-vid{background:#000}
+.vw-vid video{display:block;width:100%;height:auto}
+.vw-vid.wide{margin-top:clamp(32px,4vw,52px);max-width:min(100%,960px,calc(70vh * 16 / 9))}
+.vw-vid.tall{width:100%}
+.vw-txt{margin-top:clamp(24px,3vw,36px);max-width:36em}
+.vw-txt p{margin:0 0 18px;font-size:17px;line-height:1.6}
+.vw-meta{font-size:14px!important;color:var(--mut)}
+.vw-meta span{font-size:13px;opacity:.75}
+.vw-split{display:grid;grid-template-columns:min(360px,calc(76vh * 9 / 16)) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+@media (max-width:760px){.vw-split{grid-template-columns:1fr}.vw-split .vw-vid{order:2;width:min(100%,320px);margin:8px auto 0}}
 </style>
 </head>
 <body>
@@ -1503,129 +1353,29 @@ footer p{margin:0;max-width:46em}
 </article>
 
 <!-- IN THE CROWD -->
-<article data-view="in-the-crowd" class="wrap case itc" hidden>
-  <header class="itc-top">
-    <p class="itc-k">Festival recap · 0:17</p>
-    <h1 class="itc-h1">In the Crowd</h1>
-    <p class="itc-sub">Capturing the feeling of being there.</p>
-  </header>
-  <div class="itc-stage">
-    <canvas class="vp-glow" width="32" height="18" aria-hidden="true"></canvas>
-    <div class="vp itc-vp" data-ambient data-cta="Watch with sound" data-name="In the Crowd">
-      <video controls playsinline preload="metadata" poster="media/itc-poster.jpg" src="media/in-the-crowd.mp4" aria-label="In the Crowd, a 17-second festival recap"></video>
-    </div>
+<article data-view="in-the-crowd" class="wrap case vw" hidden>
+  <h1>In the Crowd</h1>
+  <p class="tag">Capturing the feeling of being there.</p>
+  <div class="vw-vid wide"><video controls playsinline preload="metadata" poster="media/itc-poster.jpg" src="media/in-the-crowd.mp4" aria-label="In the Crowd video"></video></div>
+  <div class="vw-txt">
+    <p>A short recap from We Belong Here. When I watch festival recaps, I want to feel like I’m back in the crowd, so this one moves between the stage and the people around it: friends dancing, the lights, the little moments in between.</p>
+    <p class="vw-meta">Concept, music &amp; edit · 0:17<br><span>Independent project, not affiliated with or commissioned by the festival.</span></p>
   </div>
-  <dl class="itc-cred rv">
-    <div><dt>My role</dt><dd>Concept, music sync &amp; edit</dd></div>
-    <div><dt>Format</dt><dd>Widescreen festival recap · 0:17</dd></div>
-    <div><dt>Context</dt><dd>An independent recap featuring footage from We Belong Here. Not commissioned by or produced with the festival.</dd></div>
-  </dl>
-  <section class="itc-why rv">
-    <p class="itc-k">Why I made it</p>
-    <p class="itc-q">When I watch festival recaps, I want to feel like I’m back in the crowd. I wanted to create something that captured not only the production and performances, but also the people, energy, and little moments that make these experiences memorable.</p>
-  </section>
-  <section class="itc-cut">
-    <div class="itc-cut-h rv">
-      <h2 class="itc-h2">The cut</h2>
-      <p>Eleven shots in seventeen seconds. Tap the strip to jump in.</p>
-    </div>
-    <div class="itc-tl rv">
-      <button type="button" class="itc-strip" aria-label="Jump to a moment in the video"><span style="flex:4.667"><img src="media/itc-s01.jpg" alt="" loading="lazy" width="240" height="135"></span><span style="flex:1.833"><img src="media/itc-s02.jpg" alt="" loading="lazy" width="240" height="135"></span><span style="flex:2.1"><img src="media/itc-s03.jpg" alt="" loading="lazy" width="240" height="135"></span><span style="flex:1.5"><img src="media/itc-s04.jpg" alt="" loading="lazy" width="240" height="135"></span><span style="flex:0.333"><img src="media/itc-s05.jpg" alt="" loading="lazy" width="240" height="135"></span><span style="flex:0.4"><img src="media/itc-s06.jpg" alt="" loading="lazy" width="240" height="135"></span><span style="flex:1.7"><img src="media/itc-s07.jpg" alt="" loading="lazy" width="240" height="135"></span><span style="flex:1.1"><img src="media/itc-s08.jpg" alt="" loading="lazy" width="240" height="135"></span><span style="flex:1.267"><img src="media/itc-s09.jpg" alt="" loading="lazy" width="240" height="135"></span><span style="flex:1.7"><img src="media/itc-s10.jpg" alt="" loading="lazy" width="240" height="135"></span><span style="flex:0.9"><img src="media/itc-s11.jpg" alt="" loading="lazy" width="240" height="135"></span><span class="itc-ph"></span></button>
-      <ol class="itc-marks" aria-hidden="true">
-        <li style="left:0%">01</li><li style="left:26.7%">02</li><li style="left:61.9%">03</li><li style="left:71.6%">04</li>
-      </ol>
-      <div class="itc-scale" aria-hidden="true"><span style="left:0">0:00</span><span style="left:28.6%">0:05</span><span style="left:57.1%">0:10</span><span style="left:85.7%">0:15</span></div>
-    </div>
-    <div class="itc-notes">
-      <div class="rv"><figure><img src="media/itc-c1.jpg" alt="The main stage, its lights shifting from violet to orange" loading="lazy" width="960" height="540"></figure>
-        <button type="button" class="itc-tc" data-t="0">01 · 0:00 <span>▶</span></button><h3>Let the stage land</h3>
-        <p>One unbroken wide shot while the lights roll from violet to orange. Scale first, before the first cut.</p></div>
-      <div class="rv"><figure><img src="media/itc-c2.jpg" alt="A friend in a rain poncho and sunglasses screaming with excitement under red stage light" loading="lazy" width="960" height="540"></figure>
-        <button type="button" class="itc-tc" data-t="4.67">02 · 0:04 <span>▶</span></button><h3>Then the people</h3>
-        <p>The first cut drops straight into the crowd. From there, light beams, CO₂ jets and confetti trade off with friends dancing and reacting.</p></div>
-      <div class="rv"><figure><img src="media/itc-c3.jpg" alt="Friends walking along the riverfront in daylight" loading="lazy" width="960" height="540"></figure>
-        <button type="button" class="itc-tc" data-t="10.83">03 · 0:10 <span>▶</span></button><h3>A breath of daylight</h3>
-        <p>Friends walking along the river. A second of calm before the night picks back up.</p></div>
-      <div class="rv"><figure><img src="media/itc-c4.jpg" alt="Friends in sunglasses dancing with their arms up in the crowd" loading="lazy" width="960" height="540"></figure>
-        <button type="button" class="itc-tc" data-t="12.53">04 · 0:12 <span>▶</span></button><h3>Keep it moving</h3>
-        <p>After the opening hold, no shot runs much past two seconds. The cuts follow the music to the end, which closes on blue light and confetti.</p></div>
-    </div>
-  </section>
   <div class="next"><a href="#choose-tulane"><small>Next</small><span>Choose Tulane →</span></a></div>
 </article>
 
 <!-- CHOOSE TULANE -->
-<article data-view="choose-tulane" class="wrap case ct" hidden>
-  <div class="ct-grid">
-    <div class="ct-main">
-      <header class="ct-hero">
-        <p class="ct-k">Independent concept · Short-form social</p>
-        <h1 class="ct-h1"><span>Choose</span><span>Tulane.</span></h1>
-        <p class="ct-sub">More than a university. A collection of moments.</p>
-        <p class="ct-note">An independent creative concept made for Reels and TikTok. Not an official or commissioned Tulane University campaign.</p>
-        <dl class="ct-cred">
-          <div><dt>Role</dt><dd>Concept &amp; edit</dd></div>
-          <div><dt>Format</dt><dd>Vertical video · 0:14</dd></div>
-        </dl>
-      </header>
-
-      <section class="ct-why rv">
-        <div><h2>The concept</h2><p>Tulane through the eyes of someone living it. No rankings and no campus tour: just friends, nights out, game days and New Orleans.</p></div>
-        <div><h2>Who it’s for</h2><p>Prospective students picturing where they’d be happy, and current students who’ll recognise their own weekends in it.</p></div>
-        <div><h2>Why it works</h2><p>People choose a school for how it feels. Candid moments from a real student say more than a brochure can.</p></div>
-      </section>
-
-      <section class="ct-contact rv" aria-labelledby="ct-cs">
-        <div class="ct-cs-h">
-          <h2 class="ct-h2" id="ct-cs">Sixteen frames. Fourteen&nbsp;seconds.</h2>
-          <p>The photos in the edit, in order. Tap one to play from that moment.</p>
-        </div>
-        <ol class="ct-sheet">
-          <li data-t="3"><button type="button" aria-label="Play from frame 1"><img src="media/ct-f01.jpg" alt="Friends dancing at a crowded house party" loading="lazy" width="560" height="375"></button><span>1</span></li>
-          <li data-t="3.77"><button type="button" aria-label="Play from frame 2"><img src="media/ct-f02.jpg" alt="Two friends in sunglasses laughing on a bus" loading="lazy" width="560" height="375"></button><span>2</span></li>
-          <li data-t="4.43"><button type="button" aria-label="Play from frame 3"><img src="media/ct-f03.jpg" alt="Live oak branches over a campus building" loading="lazy" width="560" height="375"></button><span>3</span></li>
-          <li data-t="5.03"><button type="button" aria-label="Play from frame 4"><img src="media/ct-f04.jpg" alt="A group of friends in party outfits at night" loading="lazy" width="560" height="375"></button><span>4</span></li>
-          <li data-t="5.73"><button type="button" aria-label="Play from frame 5"><img src="media/ct-f05.jpg" alt="Two friends cheek to cheek at a night event" loading="lazy" width="560" height="375"></button><span>5</span></li>
-          <li data-t="6.43"><button type="button" aria-label="Play from frame 6"><img src="media/ct-f06.jpg" alt="Friends under parasols at an outdoor party" loading="lazy" width="560" height="375"></button><span>6</span></li>
-          <li data-t="7.1"><button type="button" aria-label="Play from frame 7"><img src="media/ct-f07.jpg" alt="Friends posing inside a bus" loading="lazy" width="560" height="375"></button><span>7</span></li>
-          <li data-t="7.73"><button type="button" aria-label="Play from frame 8"><img src="media/ct-f08.jpg" alt="A student DJ at the decks" loading="lazy" width="560" height="375"></button><span>8</span></li>
-          <li data-t="8.33"><button type="button" aria-label="Play from frame 9"><img src="media/ct-f09.jpg" alt="A crowd of friends in sunglasses" loading="lazy" width="560" height="375"></button><span>9</span></li>
-          <li data-t="8.93"><button type="button" aria-label="Play from frame 10"><img src="media/ct-f10.jpg" alt="Two friends posing in a dorm room" loading="lazy" width="560" height="375"></button><span>10</span></li>
-          <li data-t="9.6"><button type="button" aria-label="Play from frame 11"><img src="media/ct-f11.jpg" alt="Holding up a disco ball" loading="lazy" width="560" height="375"></button><span>11</span></li>
-          <li data-t="10.23"><button type="button" aria-label="Play from frame 12"><img src="media/ct-f12.jpg" alt="Two friends hugging at a festival" loading="lazy" width="560" height="375"></button><span>12</span></li>
-          <li data-t="10.8"><button type="button" aria-label="Play from frame 13"><img src="media/ct-f13.jpg" alt="Friends in football jerseys in a dorm" loading="lazy" width="560" height="375"></button><span>13</span></li>
-          <li data-t="11.47"><button type="button" aria-label="Play from frame 14"><img src="media/ct-f14.jpg" alt="A group of friends with drinks at a party" loading="lazy" width="560" height="375"></button><span>14</span></li>
-          <li data-t="12.17"><button type="button" aria-label="Play from frame 15"><img src="media/ct-f15.jpg" alt="Three friends sitting outside, one in a Tulane jersey" loading="lazy" width="560" height="375"></button><span>15</span></li>
-          <li data-t="12.9"><button type="button" aria-label="Play from frame 16"><img src="media/ct-f16.jpg" alt="Thumbs up in a packed football stadium" loading="lazy" width="560" height="375"></button><span>16</span></li>
-        </ol>
-      </section>
-
-      <section class="ct-strat">
-        <h2 class="ct-h2 rv">Selling the feeling, not just the school.</h2>
-        <div class="ct-frames rv" aria-hidden="true">
-          <figure><img src="media/ct-frame-open.jpg" alt="" loading="lazy" width="450" height="800"><figcaption>0:02</figcaption></figure>
-          <figure><img src="media/ct-frame-tulane.jpg" alt="" loading="lazy" width="450" height="800"><figcaption>0:09</figcaption></figure>
-        </div>
-        <ol class="ct-moves">
-          <li class="rv"><button type="button" data-t="0">0:00</button><h3>Start with the city</h3><p>CHOOSE, NEW and ORLEANS build one word at a time over three photos. New Orleans comes before the school does.</p></li>
-          <li class="rv"><button type="button" data-t="2.6">0:03</button><h3>Drop on the beat</h3><p>The track kicks in the moment the first full photo lands.</p></li>
-          <li class="rv"><button type="button" data-t="3">0:03</button><h3>A photo every two beats</h3><p>A new moment about every two-thirds of a second: quick enough for a scroll, slow enough to recognise a face.</p></li>
-          <li class="rv"><button type="button" data-t="5">0:05</button><h3>Let the words hold still</h3><p>CHOOSE and TULANE stay locked top and bottom while the photos change between them, so the message reads at a glance.</p></li>
-          <li class="rv"><button type="button" data-t="10.8">0:11</button><h3>End on a pile of prints</h3><p>In the last seconds the photos stack on top of each other like prints on a table, finishing in a packed stadium.</p></li>
-        </ol>
-      </section>
-    </div>
-
-    <aside class="ct-side" aria-label="Choose Tulane video">
-      <div class="ct-phone">
-        <img class="ct-print p1" src="media/ct-f02.jpg" alt="" width="560" height="375" aria-hidden="true">
-        <img class="ct-print p2" src="media/ct-f09.jpg" alt="" width="560" height="375" aria-hidden="true">
-        <div class="vp ct-vp" data-ambient data-cta="Play with sound" data-name="Choose Tulane">
-          <video controls playsinline preload="metadata" poster="media/ct-poster.jpg" src="media/choose-tulane.mp4" aria-label="Choose Tulane, a 14-second vertical video"></video>
-        </div>
-        <p class="ct-tag">9:16 · Made for Reels &amp; TikTok</p>
+<article data-view="choose-tulane" class="wrap case vw" hidden>
+  <div class="vw-split">
+    <div class="vw-vid tall"><video controls playsinline preload="metadata" poster="media/ct-poster.jpg" src="media/choose-tulane.mp4" aria-label="Choose Tulane video"></video></div>
+    <div>
+      <h1>Choose Tulane</h1>
+      <p class="tag">More than a university. A collection of moments.</p>
+      <div class="vw-txt">
+        <p>A short vertical edit about what Tulane actually feels like: friends, nights out, game days and New Orleans. Made for Reels and TikTok, and cut to the music.</p>
+        <p class="vw-meta">Concept &amp; edit · 0:14<br><span>Independent concept, not an official Tulane University campaign.</span></p>
       </div>
-    </aside>
+    </div>
   </div>
   <div class="next"><a href="#disko"><small>Next</small><span>Disko →</span></a></div>
 </article>
@@ -1799,89 +1549,6 @@ footer p{margin:0;max-width:46em}
     book.addEventListener('pointerup',e=>{if(x0===null)return;const dx=e.clientX-x0;x0=null;
       if(Math.abs(dx)>40){go(dx<0?1:-1);return}
       if(e.target.closest('.gc-right'))go(1);else if(e.target.closest('.gc-left')&&!narrow())go(-1)});
-  }
-}
-</script>
-<script>
-{
-  const motion=!matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const I={
-    play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>',
-    pause:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg>',
-    snd:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path class="ln" d="M15.5 9.2a4 4 0 0 1 0 5.6M18 6.8a7.4 7.4 0 0 1 0 10.4"/></svg>',
-    mute:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path class="ln" d="M15.5 9.5l5 5M20.5 9.5l-5 5"/></svg>',
-    fs:'<svg viewBox="0 0 24 24" aria-hidden="true"><path class="ln" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>'
-  };
-  const fmt=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
-  document.querySelectorAll('.vp').forEach(el=>{
-    const v=el.querySelector('video');v.removeAttribute('controls');
-    const amb=el.hasAttribute('data-ambient')&&motion,cta=el.dataset.cta||'Play with sound',name=el.dataset.name||'the video';
-    if(amb){v.muted=true;v.loop=true;v.setAttribute('muted','');v.preload='auto'}
-    el.insertAdjacentHTML('beforeend',`<button type="button" class="vp-big" aria-label="Play ${name} with sound">${I.play}<span>${cta}</span></button>
-      <div class="vp-bar"><button type="button" class="vp-pp" aria-label="Pause">${I.pause}</button>
-      <div class="vp-prog" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0" aria-valuetext="0:00"><i></i></div>
-      <span class="vp-time">0:00</span><button type="button" class="vp-mute" aria-label="Mute">${I.snd}</button>
-      <button type="button" class="vp-fs" aria-label="Full screen">${I.fs}</button></div>`);
-    const big=el.querySelector('.vp-big'),pp=el.querySelector('.vp-pp'),prog=el.querySelector('.vp-prog'),bar=prog.firstElementChild,
-      time=el.querySelector('.vp-time'),mu=el.querySelector('.vp-mute'),fs=el.querySelector('.vp-fs');
-    let on=false,vis=false,idleT;
-    const glow=el.parentElement.querySelector('canvas.vp-glow'),gx=glow&&glow.getContext('2d');
-    const paint=src=>{try{gx.drawImage(src,0,0,glow.width,glow.height)}catch(e){}};
-    if(gx){const p=new Image();p.onload=()=>paint(p);p.src=v.poster;
-      let last=0;const loop=t=>{if(!v.paused&&vis&&t-last>140){paint(v);last=t}requestAnimationFrame(loop)};requestAnimationFrame(loop)}
-    const ambient=()=>{on=false;el.classList.remove('is-on');v.muted=true;v.loop=true;if(amb&&vis&&!el.closest('[hidden]'))v.play().catch(()=>{})};
-    const start=(t=0)=>{on=true;el.classList.add('is-on');v.loop=false;v.muted=false;try{v.currentTime=t}catch(e){}v.play().catch(()=>{});poke()};
-    el.vpPlay=start;
-    const poke=()=>{el.classList.remove('idle');clearTimeout(idleT);idleT=setTimeout(()=>{if(!v.paused&&!el.matches(':focus-within'))el.classList.add('idle')},2200)};
-    const tog=()=>{v.paused?v.play().catch(()=>{}):v.pause();poke()};
-    big.addEventListener('click',()=>start(0));
-    v.addEventListener('click',()=>on?tog():start(0));
-    pp.addEventListener('click',tog);
-    mu.addEventListener('click',()=>{v.muted=!v.muted;poke()});
-    fs.addEventListener('click',()=>{if(document.fullscreenElement)document.exitFullscreen();else if(el.requestFullscreen)el.requestFullscreen().catch(()=>{});else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen()});
-    const upd=()=>{const d=v.duration||0;bar.style.width=(d?v.currentTime/d*100:0)+'%';time.textContent=fmt(v.currentTime)+' / '+fmt(d);
-      prog.setAttribute('aria-valuemax',Math.round(d));prog.setAttribute('aria-valuenow',Math.round(v.currentTime));prog.setAttribute('aria-valuetext',fmt(v.currentTime))};
-    v.addEventListener('timeupdate',upd);v.addEventListener('loadedmetadata',upd);
-    v.addEventListener('play',()=>{el.classList.add('is-playing');pp.innerHTML=I.pause;pp.setAttribute('aria-label','Pause')});
-    v.addEventListener('pause',()=>{el.classList.remove('is-playing','idle');pp.innerHTML=I.play;pp.setAttribute('aria-label','Play')});
-    v.addEventListener('volumechange',()=>{el.classList.toggle('is-muted',v.muted);mu.innerHTML=v.muted?I.mute:I.snd;mu.setAttribute('aria-label',v.muted?'Unmute':'Mute')});
-    v.addEventListener('ended',()=>{big.querySelector('span').textContent='Watch again';if(amb)ambient();else{on=false;el.classList.remove('is-on')}});
-    const seekAt=x=>{const r=prog.getBoundingClientRect(),d=v.duration||0;v.currentTime=Math.min(d,Math.max(0,(x-r.left)/r.width*d));upd();poke()};
-    prog.addEventListener('pointerdown',e=>{prog.setPointerCapture(e.pointerId);seekAt(e.clientX)});
-    prog.addEventListener('pointermove',e=>{if(prog.hasPointerCapture(e.pointerId))seekAt(e.clientX)});
-    prog.addEventListener('keydown',e=>{const s=e.shiftKey?5:1,k=e.key;if(k==='ArrowRight'||k==='ArrowLeft'||k==='Home'||k==='End'){e.preventDefault();
-      v.currentTime=k==='Home'?0:k==='End'?v.duration-.1:v.currentTime+(k==='ArrowRight'?s:-s);upd();poke()}});
-    el.addEventListener('keydown',e=>{if(!on||e.target.closest('button,[role=slider]'))return;const k=e.key.toLowerCase();
-      if(k===' '||k==='k'){e.preventDefault();tog()}else if(k==='m'){v.muted=!v.muted}else if(k==='f'){fs.click()}});
-    el.addEventListener('pointermove',poke);el.addEventListener('focusin',poke);
-    if('IntersectionObserver' in window)new IntersectionObserver(es=>{for(const e of es){vis=e.isIntersecting;if(!on&&amb){vis?v.play().catch(()=>{}):v.pause()}}},{threshold:.2}).observe(el);
-    addEventListener('hashchange',()=>setTimeout(()=>{if(el.closest('[hidden]')){v.pause();if(on){on=false;el.classList.remove('is-on');v.muted=true;v.loop=true}}},0));
-    el.classList.toggle('is-muted',v.muted);if(v.muted){mu.innerHTML=I.mute;mu.setAttribute('aria-label','Unmute')}
-  });
-  if('IntersectionObserver' in window&&motion){
-    document.documentElement.classList.add('rv-js');
-    const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}},{rootMargin:'0px 0px -10% 0px'});
-    document.querySelectorAll('.itc .rv,.ct .rv').forEach(x=>io.observe(x));
-  }
-  /* In the Crowd: filmstrip + jump links */
-  const itc=document.querySelector('.itc');
-  if(itc){
-    const vp=itc.querySelector('.vp'),v=vp.querySelector('video'),strip=itc.querySelector('.itc-strip'),ph=itc.querySelector('.itc-ph');
-    const jump=t=>{vp.scrollIntoView({behavior:motion?'smooth':'auto',block:'center'});vp.vpPlay(t)};
-    strip.addEventListener('click',e=>{const r=strip.getBoundingClientRect();jump((e.clientX-r.left)/r.width*(v.duration||17.5))});
-    itc.querySelectorAll('[data-t]').forEach(b=>b.addEventListener('click',()=>jump(+b.dataset.t)));
-    const tick=()=>{ph.style.left=(v.currentTime/(v.duration||17.5)*100)+'%';requestAnimationFrame(tick)};requestAnimationFrame(tick);
-  }
-  /* Choose Tulane: contact sheet follows the video */
-  const ct=document.querySelector('.ct');
-  if(ct){
-    const vp=ct.querySelector('.vp'),v=vp.querySelector('video'),fr=[...ct.querySelectorAll('.ct-sheet li')];
-    const ts=fr.map(f=>+f.dataset.t);let cur=-1;
-    v.addEventListener('timeupdate',()=>{let i=-1;for(let k=0;k<ts.length;k++)if(v.currentTime>=ts[k])i=k;
-      if(v.paused&&!vp.classList.contains('is-on'))i=-1;
-      if(i!==cur){fr.forEach((f,k)=>f.classList.toggle('now',k===i));cur=i}});
-    fr.forEach(f=>f.querySelector('button').addEventListener('click',()=>{if(matchMedia('(max-width:900px)').matches)vp.scrollIntoView({behavior:motion?'smooth':'auto',block:'center'});vp.vpPlay(+f.dataset.t)}));
-    ct.querySelectorAll('.ct-moves [data-t]').forEach(b=>b.addEventListener('click',()=>{if(matchMedia('(max-width:900px)').matches)vp.scrollIntoView({behavior:motion?'smooth':'auto',block:'center'});vp.vpPlay(+b.dataset.t)}));
   }
 }
 </script>
