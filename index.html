@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dillon Daiagi — Work</title>
-<meta name="claude:search" content="A personal portfolio website for a marketing student focused on live music and entertainment. Visitors browse a two-column grid of large project images and open case studies for a music-tech app prototype, a student company's event and product photography, and short-form festival video edits. Clean white gallery layout in the style of an art director's portfolio, with an about page, experience and a photography page.">
+<title>Dillon Daiagi · Work</title>
+<meta name="claude:search" content="A personal portfolio website for a marketing student focused on live music and entertainment. Visitors browse a two-column grid of large project images and open case studies for a music-tech app prototype, a student company's event and product photography, and short-form festival video edits. Clean white gallery layout in the style of an art director's portfolio, with an about page and a résumé.">
 <meta name="description" content="Dillon Daiagi – marketing student at Tulane University focused on live music, festival and experiential marketing. Brand, product, event and video work.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dillondaiagi.vercel.app/">
@@ -94,6 +94,10 @@ figcaption{font-size:14px;color:var(--mut);margin-top:10px}
 .stats span{display:block;font-size:14px;color:var(--mut);margin-top:8px}
 .note{font-size:14px;color:var(--mut);max-width:52em}
 .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.grid-lab{font-size:14px;font-weight:500;color:var(--mut);margin:24px 0 0;padding-top:28px;border-top:1px solid var(--line);letter-spacing:.02em}
+.grid.vids{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 28px;padding-top:20px}
+.grid.vids .ph{aspect-ratio:1/1}
+.grid.vids h3{font-size:clamp(21px,1.8vw,26px);margin-top:14px}
 .tile.wide{grid-column:1/-1}.tile.wide .ph{aspect-ratio:12/5}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
 .split img{width:100%;height:auto}
@@ -166,6 +170,7 @@ footer p{margin:0;max-width:46em}
   .big{grid-template-columns:minmax(0,1fr)}
   .strip figure{flex-basis:78%}
   .tile.wide .ph{aspect-ratio:4/3}
+  .grid.vids{grid-template-columns:minmax(0,1fr);gap:32px}.grid.vids .ph{aspect-ratio:16/10}
   .xp li{grid-template-columns:minmax(0,1fr);gap:8px}
   nav{gap:18px}nav .ico{margin-left:4px}
   .mono{width:44px;height:44px;font-size:20px}.logo b{font-size:23px}
@@ -213,7 +218,7 @@ footer p{margin:0;max-width:46em}
 .s1{left:24%;bottom:9%;rotate:-12deg}.s2{right:8%;top:9%;rotate:10deg;z-index:1}
 .dk-tick{position:relative;z-index:3;overflow:hidden;margin:-40px 0 -14px;padding:28px 0}
 .dk-tick>div{display:flex;width:max-content;background:var(--y);color:var(--void);rotate:-1.6deg;font:400 clamp(20px,2vw,28px)/1 "Darumadrop One",sans-serif;padding:14px 0 12px;box-shadow:0 10px 24px -14px #000;animation:dk-tick 38s linear infinite}
-.dk-tick span{white-space:nowrap;text-transform:uppercase;letter-spacing:.03em}
+.dk-tick span{flex:none;white-space:nowrap;text-transform:uppercase;letter-spacing:.03em}
 @keyframes dk-tick{to{translate:-50% 0}}
 .dk-meta{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(18px,3vw,40px);list-style:none;margin:clamp(18px,3vw,36px) 0 0;padding:0}
 .dk-meta li{border-top:1px solid var(--ink);padding-top:12px;font-size:17px;line-height:1.45;font-weight:300}
@@ -747,6 +752,20 @@ footer p{margin:0;max-width:46em}
 .vw-meta span{font-size:13px;opacity:.75}
 .vw-split{display:grid;grid-template-columns:min(360px,calc(76vh * 9 / 16)) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
 @media (max-width:760px){.vw-split{grid-template-columns:1fr}.vw-split .vw-vid{order:2;width:min(100%,320px);margin:8px auto 0}}
+.cv-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.cv-head h1{margin-bottom:8px!important}
+.cv-sub{margin:0;color:var(--mut);font-size:16px}
+.cv-print{cursor:pointer;font:inherit;font-size:15px;border:0}
+.cv-tools{margin:0;font-size:16px;max-width:46em}
+.cv .sec{margin-top:clamp(36px,5vw,64px)}
+@media print{
+  header,footer,.cv-print,[data-view]:not([data-view=resume]){display:none!important}
+  [data-view=resume]{display:block!important}
+  body{font-size:11pt}.cv h1{font-size:28pt!important}.xp li{padding:10px 0;break-inside:avoid}.cv .sec{margin-top:18px}.sec>h2{font-size:16pt!important;margin-bottom:6px}
+  a{color:inherit;text-decoration:none}
+}
+.lt-role li b{display:block;font-weight:600}
+.sw-role-note{font-size:16px;color:var(--mut);margin:16px 0 0;max-width:28em}
 </style>
 </head>
 <body>
@@ -759,7 +778,7 @@ footer p{margin:0;max-width:46em}
     <nav aria-label="Main">
       <a href="#work" data-nav="work">Work</a>
       <a href="#me" data-nav="me">Me</a>
-      <a href="#photography" data-nav="photography">Photography</a>
+      <a href="#resume" data-nav="resume">Résumé</a>
       <span class="ico">
         <a href="https://www.linkedin.com/in/dillon-daiagi-11274026b/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3-.02-3-1.83-3-1.84 0-2.12 1.43-2.12 2.9V21H9z"/></svg></a>
         <a href="#me-contact" aria-label="Contact"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2zm2 2v.4l8 5.3 8-5.3V7zm16 2.8-8 5.3-8-5.3V17h16z"/></svg></a>
@@ -771,14 +790,18 @@ footer p{margin:0;max-width:46em}
 <main>
 <!-- WORK -->
 <section data-view="work" class="wrap">
+  <p class="intro">I’m Dillon. I study marketing at Tulane, co-founded a sustainable products company in high school, and will take any excuse to go see live music.</p>
   <div class="grid">
-    <a class="tile" href="#disko"><div class="ph"><img src="media/thumb-disko.jpg" alt="Three screens from the Disko app on an orange-to-pink gradient"></div><h3>Disko</h3><p>Music-tech app prototype · Brand &amp; product</p></a>
-    <a class="tile" href="#longest-table"><div class="ph"><img src="media/thumb-table.jpg" alt="Guests sharing a meal along one long outdoor table at dusk"></div><h3>The Longest Table</h3><p>SugarWare · Experiential marketing</p></a>
-    <a class="tile" href="#music-is-the-answer"><div class="ph"><img src="media/thumb-music.jpg" alt="Green lasers over a festival crowd with the words music is the answer"></div><h3>Music Is the Answer</h3><p>Festival edit · Short-form video</p></a>
-    <a class="tile" href="#sugarware"><div class="ph"><img src="media/thumb-product.jpg" alt="Two SugarWare water bottles floating in a turquoise pool"></div><h3>SugarWare</h3><p>Co-founded company · Brand, marketing &amp; photography</p></a>
-    <a class="tile" href="#genius-cat-books"><div class="ph"><img src="media/thumb-gcb.jpg" alt="The Monster Emotions picture book on a bright cartoon hillside"></div><h3>Genius Cat Books</h3><p>Social media marketing · Campaigns &amp; storytelling</p></a>
-    <a class="tile" href="#in-the-crowd"><div class="ph"><img src="media/thumb-crowd.jpg" alt="A festival main stage glowing red and orange over the crowd"></div><h3>In the Crowd</h3><p>Live music recap · Video</p></a>
-    <a class="tile" href="#choose-tulane"><div class="ph"><img src="media/thumb-tulane.jpg" alt="Friends under fringed parasols on a New Orleans street"></div><h3>Choose Tulane</h3><p>Social concept · Vertical video</p></a>
+    <a class="tile" href="#sugarware"><div class="ph"><img src="media/thumb-product.jpg" alt="Two SugarWare water bottles floating in a turquoise pool"></div><h3>SugarWare</h3><p>Co-founder &amp; CMO · $23K revenue, JA national finalist</p></a>
+    <a class="tile" href="#longest-table"><div class="ph"><img src="media/thumb-table.jpg" alt="Guests sharing a meal along one long outdoor table at dusk"></div><h3>The Longest Table</h3><p>Experiential · 500+ guests at one table</p></a>
+    <a class="tile" href="#disko"><div class="ph"><img src="media/thumb-disko.jpg" alt="Three screens from the Disko app on an orange-to-pink gradient"></div><h3>Disko</h3><p>An app for ranking DJ sets · working prototype</p></a>
+    <a class="tile" href="#genius-cat-books"><div class="ph"><img src="media/thumb-gcb.jpg" alt="The Monster Emotions picture book on a bright cartoon hillside"></div><h3>Genius Cat Books</h3><p>Social media intern · 148 comments on one giveaway</p></a>
+  </div>
+  <h2 class="grid-lab">Video</h2>
+  <div class="grid vids">
+    <a class="tile" href="#in-the-crowd"><div class="ph"><img src="media/thumb-crowd.jpg" alt="A festival main stage glowing red and orange over the crowd" loading="lazy"></div><h3>In the Crowd</h3><p>Festival recap</p></a>
+    <a class="tile" href="#music-is-the-answer"><div class="ph"><img src="media/thumb-music.jpg" alt="Green lasers over a festival crowd with the words music is the answer" loading="lazy"></div><h3>Music Is the Answer</h3><p>Festival edit</p></a>
+    <a class="tile" href="#choose-tulane"><div class="ph"><img src="media/thumb-tulane.jpg" alt="Friends under fringed parasols on a New Orleans street" loading="lazy"></div><h3>Choose Tulane</h3><p>Vertical social concept</p></a>
   </div>
 </section>
 
@@ -804,9 +827,9 @@ footer p{margin:0;max-width:46em}
   <div class="dk-tick" aria-hidden="true"><div><span>Log a set ✦ Rank it ✦ Find your next set ✦ Start a Crew ✦ Earn Spins ✦ Hit the Floor ✦&nbsp;</span><span>Log a set ✦ Rank it ✦ Find your next set ✦ Start a Crew ✦ Earn Spins ✦ Hit the Floor ✦&nbsp;</span></div></div>
 
   <ul class="dk-meta">
-    <li><small>Role</small>Founder | Product Strategy, Creative Direction, Brand Development &amp; Marketing</li>
+    <li><small>Role</small>Founder. Product, brand and marketing</li>
     <li><small>Project</small>Independent music-tech venture</li>
-    <li><small>Status</small>Currently in prototype development</li>
+    <li><small>Status</small>Working prototype, not launched yet</li>
   </ul>
 
   <section class="dk-why rv">
@@ -816,19 +839,14 @@ footer p{margin:0;max-width:46em}
       <figure class="dk-note"><img src="media/char-pin.webp" alt="" width="300" height="300"><figcaption>Ibiza – where the idea started</figcaption></figure>
     </div>
     <div class="dk-body">
-      <p>The idea for Disko came about while I was trying to decide which DJs to see in Ibiza. I wanted to know what people thought of different residencies, which performances my friends would recommend, and whether seeing a particular DJ at one venue would be a better experience than seeing them at another.</p>
-      <p>It made me realize that while there are countless ways to discover music, there isn’t a dedicated space to discover and compare live music experiences. I wanted to create something that would not only help people decide where to go next, but also give them a place to remember, rank, and share the experiences they’ve already had. That’s where Disko started.</p>
+      <p>I was in Ibiza trying to figure out which DJs to see. I wanted to know what people thought of the different residencies, which sets my friends would recommend, and whether seeing someone at one club would be better than seeing them at another.</p>
+      <p>The answers were scattered across social media clips and word of mouth. There are endless ways to find new music, but nothing that helps you compare live sets, or remember the ones you’ve already been to. So I started building it.</p>
     </div>
-  </section>
-
-  <section class="dk-row rv">
-    <h2 class="dk-k">02 · The Challenge</h2>
-    <p>Choosing which DJs to see often comes down to scattered recommendations, social media clips, and word of mouth. There is no easy way to compare individual performances, residencies, or experiences at different venues.</p>
   </section>
 
   <section class="dk-insight rv">
     <div>
-      <h2 class="dk-k">03 · The Insight</h2>
+      <h2 class="dk-k">02 · The Insight</h2>
       <p class="dk-big">Seeing a DJ at a festival isn’t the same as seeing them at a club.</p>
       <p class="dk-sub">The venue, crowd, production, and setlist can completely change the experience. It’s not just about the artist, but the individual performance.</p>
     </div>
@@ -839,14 +857,9 @@ footer p{margin:0;max-width:46em}
     </div>
   </section>
 
-  <section class="dk-row rv">
-    <h2 class="dk-k">04 · The Solution</h2>
-    <p>A social platform where electronic music fans can rate and rank individual DJ sets, discover performances through recommendations from friends and the wider community, and keep track of their own live music experiences.</p>
-  </section>
-
   <section class="dk-prod">
     <div class="dk-prod-head rv">
-      <h2 class="dk-k">05 · The product experience</h2>
+      <h2 class="dk-k">03 · The product</h2>
       <p class="dk-h">Four things Disko lets you do</p>
     </div>
     <ol class="dk-feat">
@@ -869,11 +882,11 @@ footer p{margin:0;max-width:46em}
 
   <section class="dk-sec">
     <div class="rv">
-      <h2 class="dk-k">06 · Brand identity &amp; creative direction</h2>
-      <p class="dk-state wide">Disko’s visual identity draws inspiration from vinyl culture, festival graphics, nightlife, and the playful energy of electronic music communities.</p>
+      <h2 class="dk-k">04 · Brand</h2>
+      <p class="dk-state wide">It should feel like a festival wristband, not another social app.</p>
       <div class="dk-two">
-        <p>The vibrant color palette contrasts with a dark interface to evoke the atmosphere of live music environments, while hand-drawn typography and illustrated characters give the brand an approachable, personality-driven identity.</p>
-        <p>The goal was to create a brand that felt like an extension of festival culture rather than another conventional social media platform.</p>
+        <p>Loud colors on a dark screen, because that’s what a set looks like from the crowd. Hand-drawn type and a cast of little characters so it feels fun to open, not like a review site.</p>
+        <p>The record shows up everywhere: it’s the O in the logo, the app icon and the button you press to log a set.</p>
       </div>
     </div>
 
@@ -928,9 +941,9 @@ footer p{margin:0;max-width:46em}
 
   <section class="dk-sec">
     <div class="rv">
-      <h2 class="dk-k">07 · Community &amp; growth strategy</h2>
-      <p class="dk-state wide">Disko’s proposed growth strategy centers on the existing behaviors of electronic music fans: sharing festival experiences, debating favorite performances, and discovering artists through friends.</p>
-      <div class="dk-two"><p>The platform is designed to encourage organic growth through shareable rankings, collaborative Crews, personalized recommendations, and user-generated content, with potential opportunities for festival partnerships, artist collaborations, and event-based activations.</p></div>
+      <h2 class="dk-k">05 · Growth</h2>
+      <p class="dk-state wide">Fans already post their festival stories and argue about who had the best set. Disko just gives them something to post.</p>
+      <div class="dk-two"><p>Every ranking is designed to be shared, Crews pull your friends in, and festivals are the obvious partners: the night people care most about logging a set is the night they saw it.</p></div>
     </div>
     <h3 class="dk-lab rv">Proposed campaign concepts</h3>
     <ol class="dk-ideas rv">
@@ -980,7 +993,7 @@ footer p{margin:0;max-width:46em}
   </section>
 
   <section class="dk-sec rv">
-    <h2 class="dk-k">08 · My contributions</h2>
+    <h2 class="dk-k">06 · What I did</h2>
     <ul class="dk-contrib">
       <li>Concept development and product positioning</li><li>Brand identity and creative direction</li>
       <li>User experience and feature development</li><li>Community engagement and growth strategy</li>
@@ -989,7 +1002,7 @@ footer p{margin:0;max-width:46em}
     <div class="btns" style="margin-top:32px"><a class="dk-btn ink" href="https://dj-app-coral.vercel.app/" target="_blank" rel="noopener"><span class="vinyl sm" aria-hidden="true"><i></i></span>Take Disko for a spin ↗</a></div>
     <p class="note" style="margin-top:20px">Disko is an independent prototype in development, not a launched product. Artist and festival names in the app and mockups are sample data; no affiliation is implied.</p>
   </section>
-  <div class="next"><a href="#longest-table"><small>Next</small><span>The Longest Table →</span></a></div>
+  <div class="next"><a href="#genius-cat-books"><small>Next</small><span>Genius Cat Books →</span></a></div>
 </article>
 
 <!-- LONGEST TABLE -->
@@ -1016,12 +1029,6 @@ footer p{margin:0;max-width:46em}
     </div>
   </section>
 
-  <div class="cis lt-cis">
-    <div><h2>The Challenge</h2><p>Introduce a young sustainable brand to its community in a way people would remember – not just walk past another booth.</p></div>
-    <div><h2>The Insight</h2><p>People connect with what they use. A lunchbox shared over dinner says more about a product than any sign or flyer could.</p></div>
-    <div><h2>The Approach</h2><p>Build the brand into the experience: one long table, one shared meal, with SugarWare’s products, displays and messaging part of the evening rather than beside it.</p></div>
-  </div>
-
   <section class="lt-story">
     <figure class="lt-a"><img src="media/table-booth.jpg" alt="The SugarWare team at their branded booth with a SugarWare backdrop and illustrated tablecloth" loading="lazy" width="709" height="516"><figcaption><b>01 · On-site activation</b>The SugarWare booth: the brand backdrop, an illustrated tablecloth and the products on display.</figcaption></figure>
     <figure class="lt-b"><img src="media/table-product.jpg" alt="Two attendees smiling while holding SugarWare lunchboxes" loading="lazy" width="709" height="516"><figcaption><b>02 · Product in hand</b>Guests didn’t just see the lunchboxes – they held them and used them at the meal.</figcaption></figure>
@@ -1029,26 +1036,15 @@ footer p{margin:0;max-width:46em}
     <figure class="lt-c"><img src="media/table-dance.jpg" alt="Attendees dancing together on the field" loading="lazy" width="709" height="516"><figcaption><b>03 · Community programming</b>Programming on the field made the evening a shared experience, not just a dinner.</figcaption></figure>
   </section>
 
-  <section class="lt-how">
-    <h2 class="lt-h2">How it came together</h2>
-    <ol>
-      <li><b>Planning &amp; organization</b>Shaping the event with the SugarWare team as the Summit’s closing moment.</li>
-      <li><b>Promotion</b>Promoting the event ahead of the night.</li>
-      <li><b>Physical branding</b>The backdrop, displays and marketing materials that carried the identity on site.</li>
-      <li><b>Product integration</b>Putting SugarWare lunchboxes on the table, so the product was part of the meal itself.</li>
-      <li><b>Attendee engagement</b>Engaging attendees at the booth and throughout the evening.</li>
-      <li><b>Coverage</b>Photographing the event and sharing it on SugarWare’s social channels afterwards.</li>
-    </ol>
-  </section>
-
   <section class="lt-role">
-    <div><h2 class="lt-h2">My part</h2><p>The Longest Table was a team effort – SugarWare helped organize and host it within the Summit. My responsibilities:</p></div>
+    <div><h2 class="lt-h2">My part</h2><p>This was a team effort. SugarWare helped organize and host it as the Summit’s closing event, and these were the pieces I owned or worked on.</p></div>
     <ul>
-      <li>Helped plan and organize the event</li>
-      <li>Event promotion</li>
-      <li>SugarWare’s physical branding and marketing materials</li>
-      <li>On-site brand activation and attendee engagement</li>
-      <li>Event photography and social coverage</li>
+      <li><span><b>Planning</b>Helped plan and organize the event with the SugarWare team.</span></li>
+      <li><span><b>Promotion</b>Promoted the event ahead of the night.</span></li>
+      <li><span><b>Physical branding</b>The backdrop, displays and marketing materials at the booth.</span></li>
+      <li><span><b>Product on the table</b>SugarWare lunchboxes at the place settings, so guests used them during the meal.</span></li>
+      <li><span><b>On site</b>Ran the booth and talked with guests through the evening.</span></li>
+      <li><span><b>Coverage</b>Shot the photos on this page and posted them to SugarWare’s channels.</span></li>
     </ul>
   </section>
 
@@ -1057,25 +1053,18 @@ footer p{margin:0;max-width:46em}
     <span><small>The brand behind the table</small><b>SugarWare: the company, the brand and the results</b><i>Read the SugarWare case study →</i></span>
   </a>
   <p class="note" style="margin-top:16px">Photography: Dillon Daiagi · Published by @sugarware_co</p>
-  <div class="next"><a href="#music-is-the-answer"><small>Next</small><span>Music Is the Answer →</span></a></div>
+  <div class="next"><a href="#disko"><small>Next</small><span>Disko →</span></a></div>
 </article>
 
 <!-- MUSIC IS THE ANSWER -->
-<article data-view="music-is-the-answer" class="wrap case" hidden>
+<article data-view="music-is-the-answer" class="wrap case vw" hidden>
   <h1>Music Is the Answer</h1>
-  <p class="tag">Not a record of who played, but a feeling of being there.</p>
-  <ul class="credits">
-    <li><b>Role</b> – Concept &amp; edit</li>
-    <li><b>Format</b> – Short-form social video · 0:14</li>
-    <li><b>Context</b> – Personal project, not commissioned by any festival shown</li>
-  </ul>
-  <div class="sec" style="margin-top:40px"><div class="vid"><video controls playsinline preload="metadata" poster="media/poster-music.jpg" src="media/music-is-the-answer.mp4" aria-label="Music Is the Answer video"></video></div></div>
-  <div class="cis">
-    <div><h2>The Idea</h2><p>One line of text, held steady over every shot, while the stages, lights and crowds change around it.</p></div>
-    <div><h2>The Craft</h2><p>Cuts are beat-matched to the track, so the contrast between stages and lighting reads as one continuous build rather than a slideshow.</p></div>
-    <div><h2>The Point</h2><p>Festival content works best when it sells the atmosphere and the community, not just the lineup.</p></div>
+  <div class="vw-vid wide"><video controls playsinline preload="metadata" poster="media/poster-music.jpg" src="media/music-is-the-answer.mp4" aria-label="Music Is the Answer video"></video></div>
+  <div class="vw-txt">
+    <p>One line of text that never moves, while the stages, lights and crowds change behind it. Every cut lands on the beat.</p>
+    <p class="vw-meta">Concept &amp; edit · 0:14<br><span>Personal project, not commissioned by any festival shown.</span></p>
   </div>
-  <div class="next"><a href="#sugarware"><small>Next</small><span>SugarWare →</span></a></div>
+  <div class="next"><a href="#choose-tulane"><small>Next</small><span>Choose Tulane →</span></a></div>
 </article>
 
 <!-- SUGARWARE PRODUCT -->
@@ -1229,7 +1218,8 @@ footer p{margin:0;max-width:46em}
   <section class="sw-sec sw-role">
     <div>
       <p class="sw-k">My role</p>
-      <blockquote>“This experience inspired me to work in business and digital marketing.”<cite>– Dillon Daiagi, CMO, in the Spark Tank deck</cite></blockquote>
+      <blockquote>I ran how SugarWare looked, sounded and showed up.</blockquote>
+      <p class="sw-role-note">The company’s revenue and awards belong to the whole team. The brand, the photos, the posts and the events were my side of it.</p>
     </div>
     <div>
       <ul class="sw-list">
@@ -1245,7 +1235,7 @@ footer p{margin:0;max-width:46em}
       <div class="btns"><a class="btn" href="https://www.instagram.com/sugarware_co/" target="_blank" rel="noopener">@sugarware_co ↗</a></div>
     </div>
   </section>
-  <div class="next"><a href="#genius-cat-books"><small>Next</small><span>Genius Cat Books →</span></a></div>
+  <div class="next"><a href="#longest-table"><small>Next</small><span>The Longest Table →</span></a></div>
 </article>
 
 <!-- GENIUS CAT BOOKS -->
@@ -1344,10 +1334,6 @@ footer p{margin:0;max-width:46em}
     </dl>
   </section>
 
-  <section class="gc-take">
-    <p class="gc-k">What I took from it</p>
-    <p class="gc-quote">This experience taught me how to take an existing story, understand its audience, and find new ways to make people connect with it.</p>
-  </section>
   <div class="next"><a href="#in-the-crowd"><small>Next</small><span>In the Crowd →</span></a></div>
 </article>
 
@@ -1360,7 +1346,7 @@ footer p{margin:0;max-width:46em}
     <p>A short recap from We Belong Here. When I watch festival recaps, I want to feel like I’m back in the crowd, so this one moves between the stage and the people around it: friends dancing, the lights, the little moments in between.</p>
     <p class="vw-meta">Concept, music &amp; edit · 0:17<br><span>Independent project, not affiliated with or commissioned by the festival.</span></p>
   </div>
-  <div class="next"><a href="#choose-tulane"><small>Next</small><span>Choose Tulane →</span></a></div>
+  <div class="next"><a href="#music-is-the-answer"><small>Next</small><span>Music Is the Answer →</span></a></div>
 </article>
 
 <!-- CHOOSE TULANE -->
@@ -1375,7 +1361,7 @@ footer p{margin:0;max-width:46em}
       </div>
     </div>
   </div>
-  <div class="next"><a href="#disko"><small>Next</small><span>Disko →</span></a></div>
+  <div class="next"><a href="#sugarware"><small>Next</small><span>SugarWare →</span></a></div>
 </article>
 
 <!-- PHOTOGRAPHY -->
@@ -1397,6 +1383,43 @@ footer p{margin:0;max-width:46em}
   <p class="note" style="margin-top:22px">All photographs by Dillon Daiagi.</p>
 </section>
 
+<!-- RESUME -->
+<section data-view="resume" class="wrap page cv" hidden>
+  <div class="cv-head">
+    <div>
+      <h1>Résumé</h1>
+      <p class="cv-sub">Dillon Daiagi · Marketing, Tulane University, Class of 2029 · <a href="mailto:ddaiagi@tulane.edu">ddaiagi@tulane.edu</a> · <a href="https://www.linkedin.com/in/dillon-daiagi-11274026b/" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+    <button type="button" class="btn alt cv-print" onclick="print()">Save as PDF</button>
+  </div>
+
+  <section class="sec">
+    <h2>Experience</h2>
+    <ul class="xp">
+      <li><h3>SugarWare<span class="when">Co-founder &amp; Chief Marketing Officer · Aug 2023 – May 2024</span></h3><p>Ran brand, social, photography and events for a Junior Achievement student company selling sugarcane-bioplastic lunchboxes and bottles. The company did $23K in revenue, sold 918 units and was one of about 15 companies picked to compete at the JA national summit. <a href="#sugarware">Case study</a> · <a href="#longest-table">The Longest Table</a></p></li>
+      <li><h3>Agentsy.pro<span class="when">Marketing Consultant Intern · Barcelona · Jun – Jul 2026</span></h3><p>Six-week internship through Tulane and CIEE at an AI-focused marketing consultancy. Researched creators and community leaders, found prospects with LinkedIn Sales Navigator and supported outreach. Worked on the website, content and promotion for an AI-powered Barcelona guide.</p></li>
+      <li><h3>Genius Cat Books<span class="when">Social Media Intern · Miami · Jun 2024 – Jul 2025</span></h3><p>Planned Instagram campaigns and teacher giveaways and made the content for them. One giveaway drew 148 comments, and the publisher’s Instagram engagement grew 600%+ while I was there. <a href="#genius-cat-books">Case study</a></p></li>
+      <li><h3>NSU University School<span class="when">Student Events Coordinator · 2024 – 2025</span></h3><p>Planned school-wide events and ran the official social accounts. Helped deliver a Homecoming for 400+ people and grew official Instagram reach by 312%.</p></li>
+      <li><h3>NSU University School<span class="when">Class Historian, Class of 2025 · 2022 – 2024</span></h3><p>Ran class social media and photographed student life. Negotiated a sponsorship with Playa Bowls, helped raise $16,000 for prom and grew followers 124% in three months.</p></li>
+      <li><h3>Discount Truck Parking<span class="when">Digital Marketing Intern · Jun 2022 – May 2023</span></h3><p>SEO, targeted email, digital content and customer communication. Website traffic rose 32%.</p></li>
+      <li><h3>Peanut Butter<span class="when">Short film, dir. James Rohan · On-set stand-in · 2026</span></h3><p>Cast stand-in on a professional short film set.</p></li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <h2>Education</h2>
+    <ul class="xp">
+      <li><h3>Tulane University<span class="when">A. B. Freeman School of Business · 2025 – 2029 (expected)</span></h3><p>Marketing major, Hospitality certificate in progress. Coursework includes Entertainment &amp; Festival Management, Entrepreneurship and Business Law, including a negotiation project on a hypothetical campus appearance.</p></li>
+      <li><h3>NSU University School<span class="when">Graduated 2025</span></h3><p>DECA, Junior Achievement Fellows, Operation Smile, Model United Nations, New to U Ambassador.</p></li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <h2>Tools</h2>
+    <p class="cv-tools">Canva, CapCut, Picsart · Instagram, TikTok, Pinterest · Shopify · LinkedIn Sales Navigator · Word, Excel, PowerPoint</p>
+  </section>
+</section>
+
 <!-- ME -->
 <section data-view="me" class="wrap page" hidden>
   <h1 class="me-h">I’m Dillon!</h1>
@@ -1405,47 +1428,14 @@ footer p{margin:0;max-width:46em}
       <p>Originally from South Florida, currently studying marketing at Tulane in New Orleans. I love electronic music, traveling, film photography, and finding any excuse to experience something new.</p>
       <p>I’m usually planning my next trip, looking for new music, or convincing my friends to come to another festival with me.</p>
       <p>This website is a little collection of the things I love, the things I’ve made, and everything in between.</p>
-      <div class="btns"><a class="btn" href="#me-contact">Get in touch</a><a class="btn alt" href="https://www.linkedin.com/in/dillon-daiagi-11274026b/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+      <div class="btns"><a class="btn" href="#me-contact">Get in touch</a><a class="btn alt" href="#resume">Résumé</a></div>
     </div>
     <ul class="facts">
       <li><span>Studying</span><span>Marketing, A. B. Freeman School of Business, Tulane University · Class of 2029</span></li>
-      <li><span>Certificate</span><span>Hospitality (in progress)</span></li>
       <li><span>Based in</span><span>New Orleans · from Miami, Florida</span></li>
-      <li><span>Interested in</span><span>Festival and experiential marketing, brand partnerships, artist marketing, social media, creative content and PR</span></li>
       <li><span>Making</span><span>Disko, a music-tech app prototype</span></li>
     </ul>
   </div>
-
-  <section class="sec">
-    <h2>Experience</h2>
-    <ul class="xp">
-      <li><h3>Agentsy.pro<span class="when">Marketing Consultant Intern · Barcelona · Jun – Jul 2026</span></h3><p>Six-week international internship through Tulane and CIEE at an AI-focused marketing consultancy. Researched creators and community leaders, found prospects with LinkedIn Sales Navigator and supported outreach. Worked on the website, content, user experience and promotion for an AI-powered Barcelona guide, plus guide concepts including Dietitian AI, EU Inc Guide and LinkedIn Manager Guide.</p></li>
-      <li><h3>Genius Cat Books<span class="when">Social Media Intern · Miami · Jun 2024 – Jul 2025</span></h3><p>Created social content and planned Instagram campaigns and teacher giveaways. These initiatives contributed to an increase of over 600% in Instagram engagement. <a href="#genius-cat-books">See the case study</a>.</p></li>
-      <li><h3>SugarWare<span class="when">Co-founder &amp; CMO · Aug 2023 – May 2024</span></h3><p>Led brand, social, photography and events for a Junior Achievement student company selling sugarcane-bioplastic lunchboxes and bottles. <a href="#sugarware">See the case study</a>.</p></li>
-      <li><h3>NSU University School<span class="when">Student Events Coordinator · 2024 – 2025</span></h3><p>Planned school-wide events and ran official social accounts. Helped deliver a Homecoming attended by more than 400 people and grew official Instagram reach by 312%.</p></li>
-      <li><h3>NSU University School<span class="when">Class Historian, Class of 2025 · 2022 – 2024</span></h3><p>Managed class social media and photographed student life. Grew Instagram followers by 124% in three months, negotiated a sponsorship with Playa Bowls and contributed to a prom fundraiser that raised $16,000.</p></li>
-      <li><h3>Discount Truck Parking<span class="when">Digital Marketing Intern · Jun 2022 – May 2023</span></h3><p>Supported SEO, targeted email marketing, digital content and customer communication, contributing to a 32% increase in website traffic.</p></li>
-      <li><h3>Peanut Butter<span class="when">Short film, dir. James Rohan · On-set stand-in · 2026</span></h3><p>Worked as a cast stand-in on set, following direction and seeing a professional production workflow up close.</p></li>
-    </ul>
-  </section>
-
-  <section class="sec">
-    <h2>Education</h2>
-    <ul class="xp">
-      <li><h3>Tulane University<span class="when">A. B. Freeman School of Business · 2025 – 2029 (expected)</span></h3><p>Marketing major, Hospitality certificate in progress. Coursework includes Entertainment &amp; Festival Management, Marketing Fundamentals, Entrepreneurship, Organizational Behavior and Business Law, including a negotiation project on a hypothetical campus appearance.</p></li>
-      <li><h3>NSU University School<span class="when">Graduated 2025</span></h3><p>Deeply involved in entrepreneurship, marketing, student leadership and event planning. DECA, Junior Achievement Fellows, Operation Smile, Model United Nations and New to U Ambassador.</p></li>
-    </ul>
-  </section>
-
-  <section class="sec">
-    <h2>Skills</h2>
-    <div class="skills">
-      <div><h3>Marketing &amp; business</h3><ul><li>Marketing &amp; brand strategy</li><li>Social media marketing</li><li>Audience &amp; community engagement</li><li>Market &amp; influencer research</li><li>Sponsorship outreach</li><li>Email marketing &amp; SEO</li><li>Entrepreneurship</li></ul></div>
-      <div><h3>Creative</h3><ul><li>Photography</li><li>Short-form video editing</li><li>Content creation</li><li>Visual storytelling</li><li>Brand identity</li><li>Product storytelling</li></ul></div>
-      <div><h3>Events</h3><ul><li>Event planning &amp; coordination</li><li>Event promotion</li><li>Experiential marketing</li><li>Community events</li><li>Project coordination</li></ul></div>
-      <div><h3>Tools</h3><ul><li>Canva, CapCut, Picsart</li><li>Instagram, TikTok, Pinterest</li><li>LinkedIn Sales Navigator</li><li>Shopify</li><li>Word, Excel, PowerPoint</li><li>AI-assisted creative tools</li></ul></div>
-    </div>
-  </section>
 
   <section class="contact" id="me-contact">
     <h2>See you at the next show.</h2>
@@ -1458,8 +1448,8 @@ footer p{margin:0;max-width:46em}
 
 <footer>
   <div class="wrap">
-    <nav aria-label="Footer"><a href="#work">Work</a><a href="#me">Me</a><a href="#photography">Photography</a></nav>
-    <p>© 2026 Dillon Daiagi. Videos and Disko are independent personal projects. Festival, venue and brand names identify where work was made; no affiliation is implied.</p>
+    <nav aria-label="Footer"><a href="#work">Work</a><a href="#me">Me</a><a href="#resume">Résumé</a><a href="mailto:ddaiagi@tulane.edu">Email</a></nav>
+    <p>© 2026 Dillon Daiagi. Festival, venue and brand names show where work was made, not an affiliation.</p>
   </div>
 </footer>
 
@@ -1468,7 +1458,7 @@ footer p{margin:0;max-width:46em}
   const views=[...document.querySelectorAll('[data-view]')];
   const names=new Set(views.map(v=>v.dataset.view));
   const section={disko:'work','longest-table':'work','music-is-the-answer':'work',sugarware:'work','in-the-crowd':'work','choose-tulane':'work','genius-cat-books':'work'};
-  const titles={work:'Work',me:'Me',photography:'Photography',disko:'Disko','longest-table':'The Longest Table','music-is-the-answer':'Music Is the Answer',sugarware:'SugarWare','in-the-crowd':'In the Crowd','choose-tulane':'Choose Tulane','genius-cat-books':'Genius Cat Books'};
+  const titles={work:'Work',me:'Me',resume:'Résumé',photography:'Photography',disko:'Disko','longest-table':'The Longest Table','music-is-the-answer':'Music Is the Answer',sugarware:'SugarWare','in-the-crowd':'In the Crowd','choose-tulane':'Choose Tulane','genius-cat-books':'Genius Cat Books'};
   function show(){
     let h=location.hash.slice(1);
     let anchor=null;
@@ -1481,7 +1471,7 @@ footer p{margin:0;max-width:46em}
     }
     const top=section[h]||h;
     document.querySelectorAll('[data-nav]').forEach(a=>{a.dataset.nav===top?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
-    document.title='Dillon Daiagi — '+(titles[h]||'Work');
+    document.title='Dillon Daiagi · '+(titles[h]||'Work');
     if(anchor){const el=document.getElementById(anchor);if(el)el.scrollIntoView()}else window.scrollTo(0,0);
   }
   for(const c of document.querySelectorAll('.carousel')){
